@@ -1,0 +1,6 @@
+{
+  "family": {"role":"family","ids":["CN-0038","CN-0103","CN-0136"]},
+  "student": {"role":"student","ids":["CN-0003","CN-0060","CN-0081"]},
+  "delivery": {"role":"courier","ids":["US-0290","US-0318","US-0375"]},
+  "receiver": {"role":"recipient","ids":["US-0069","US-0075","US-0082"]}
+}

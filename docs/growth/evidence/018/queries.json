@@ -1,0 +1,42 @@
+[
+  {
+    "region": "cn",
+    "topic": "family",
+    "q": "想找那种下午还在公司开会，眼看快到放学时间了，得先问问家里谁能去接娃，实在没人就跟同事商量提前走一会儿的人。"
+  },
+  {
+    "region": "cn",
+    "topic": "student",
+    "q": "想聊聊每个月生活费得掰着花的人，比如这学期选了门课，老师说要买教材，就先在宿舍群里问有没有人能借一本，再去校内二手群比价。"
+  },
+  {
+    "region": "cn",
+    "topic": "retail",
+    "q": "有人从试衣间探头说这条裤子腰有点紧，想换大一码。我想找平时会接过裤子看吊牌、去后仓翻同款，找不到还得问隔壁分店的人。"
+  },
+  {
+    "region": "cn",
+    "topic": "buyer",
+    "q": "有没有人跟我一样，逛街试外套时小号抬手有点卡，中号肩膀又太宽，得请店里的人再拿件别的版型，自己穿上对着镜子来回比？"
+  },
+  {
+    "region": "us",
+    "topic": "delivery",
+    "q": "Who keeps running into this on their route? They've got three boxes for the same building, nobody's answering the buzzer, and they're trying to reach someone inside before moving on to the next stop."
+  },
+  {
+    "region": "us",
+    "topic": "receiver",
+    "q": "I'd like to hear from people who get a photo saying their order was dropped off, realize that's somebody else's porch, and text the neighbors to see where their box ended up."
+  },
+  {
+    "region": "us",
+    "topic": "pickup",
+    "q": "When someone pulls up for a curbside order, who's the one checking the parking spot number on a handheld, grabbing the right bags from the back and taking them out to the car?"
+  },
+  {
+    "region": "us",
+    "topic": "shopper",
+    "q": "Looking for folks who order ahead so they can swing by the store after work, wait for the ready email, then show the person at the counter a barcode on their phone to get their stuff."
+  }
+]

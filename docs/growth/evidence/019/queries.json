@@ -1,0 +1,42 @@
+[
+  {
+    "region": "cn",
+    "topic": "family",
+    "q": "想找平时自己接孩子的家长，碰到公司临时加会，赶不上小学放学，只好在班级群里请熟悉的家长顺路把孩子接走。"
+  },
+  {
+    "region": "cn",
+    "topic": "family",
+    "q": "有没有上班时突然被要求替同事顶班的爸妈？他们得临时拜托亲戚去幼儿园接孩子，却因为对方不在接送名单上，差点没接成。"
+  },
+  {
+    "region": "cn",
+    "topic": "student",
+    "q": "想访谈还在读大学、每月生活费固定的人，开学发现几门课都要买指定教材，得在借书、买二手书和买新书之间算一算。"
+  },
+  {
+    "region": "cn",
+    "topic": "student",
+    "q": "在学校读设计的人里，有没有原本打算选一门工作室课，算上整学期要自己掏的材料费和打样费，发现超出预算就换了课的？"
+  },
+  {
+    "region": "us",
+    "topic": "delivery",
+    "q": "I'm looking for people who get to an apartment building with a van full of packages to drop off and lose time on their route when the entry code fails and nobody picks up the buzzer."
+  },
+  {
+    "region": "us",
+    "topic": "delivery",
+    "q": "Who has had to bring a parcel back to the depot after a stop on their evening route because the GPS pin landed between two houses and neither had a visible street number?"
+  },
+  {
+    "region": "us",
+    "topic": "receiver",
+    "q": "I'd like to talk to people who got a delivery photo for an order they placed, recognized a neighbor's porch instead of their own, and went over to pick up their box."
+  },
+  {
+    "region": "us",
+    "topic": "receiver",
+    "q": "Can I find shoppers who checked the address on their order and saw it was correct, but the carrier confirmed their package had gone to a different town and they never got it back?"
+  }
+]

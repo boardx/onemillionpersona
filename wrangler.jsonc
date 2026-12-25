@@ -1,0 +1,24 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "onemillionpersona",
+  "main": "server/index.mjs",
+  "compatibility_date": "2026-12-24",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {"directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"]},
+  "durable_objects": {
+    "bindings": [
+      { "name": "SPACES", "class_name": "Workspace" },
+      { "name": "CATALOG", "class_name": "Catalog" },
+      { "name": "LEDGER", "class_name": "Ledger" }
+    ]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Workspace", "Catalog", "Ledger"] }],
+  "ratelimits": [
+    { "name": "WRITES", "namespace_id": "268406", "simple": { "limit": 45, "period": 60 } }
+  ],
+  "triggers": { "crons": ["19 0 * * *"] },
+  "observability": { "enabled": true, "head_sampling_rate": 0.05, "logs": { "enabled": true, "invocation_logs": false } },
+  "minify": true
+}

@@ -1,0 +1,27 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+node_modules/
+data/
+artifacts/
+tmp/
+*.log
+.wrangler/
+.dev.vars*
+worker-configuration.d.ts
+wrangler.production.json
+/output/
+
+# Local business plans, release reports and screenshots. Keep search test fixtures.
+/docs/business.md
+/docs/forecast.html
+/docs/growth/*
+!/docs/growth/evidence/
+/docs/growth/evidence/*
+!/docs/growth/evidence/[0-9][0-9][0-9]/
+/docs/growth/evidence/*/*
+!/docs/growth/evidence/*/queries.json
+!/docs/growth/evidence/019/tasks.json
+!/docs/growth/evidence/010/holdout.json
+!/docs/growth/evidence/010/unseen.json

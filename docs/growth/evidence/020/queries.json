@@ -1,0 +1,42 @@
+[
+  {
+    "region": "cn",
+    "topic": "retail",
+    "q": "想找在国内服装店做导购的人聊聊，顾客试穿时要换个码，你们一般怎么用店里的 POS 查库存、找同事拿货？"
+  },
+  {
+    "region": "cn",
+    "topic": "buyer",
+    "q": "有没有经常在购物 app 上买衣服的人，平时穿 M 码，换个牌子又怕买小了，下单前会看哪些信息来选尺码？"
+  },
+  {
+    "region": "cn",
+    "topic": "student",
+    "q": "想了解大学生怎么控制每月的软件订阅费，像 AI 写作工具、笔记 app 都在自动续费，生活费紧的时候怎么决定留哪个？"
+  },
+  {
+    "region": "cn",
+    "topic": "family",
+    "q": "找下班时间赶不上小学放学的上班族家长，平时怎么安排接孩子？临时要加班开 Zoom 会，怎么协调谁去校门口接？"
+  },
+  {
+    "region": "us",
+    "topic": "hiring",
+    "q": "Looking for hiring managers who run their own interviews. How do you find a slot that works for your panel in PT and a candidate on the East Coast?"
+  },
+  {
+    "region": "us",
+    "topic": "applicant",
+    "q": "Any job seekers who've had to reschedule a remote interview because the invite was in ET and they were on Pacific time? How did you get a new time confirmed?"
+  },
+  {
+    "region": "us",
+    "topic": "pickup",
+    "q": "Anyone work the pickup counter at a US store? When a customer shows up for a BOPIS order, how do you track down the bag and mark it picked up?"
+  },
+  {
+    "region": "us",
+    "topic": "shopper",
+    "q": "Looking for shoppers who order online and pick up in store after work. How do you know it's ready, and what do you need to show at the counter to get your stuff?"
+  }
+]

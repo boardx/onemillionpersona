@@ -1,0 +1,42 @@
+[
+  {
+    "region": "cn",
+    "topic": "family",
+    "q": "想找几位最近换了班次、得重新安排谁送孩子上小学、谁放学去接的爸妈聊聊。"
+  },
+  {
+    "region": "cn",
+    "topic": "student",
+    "q": "有没有还在读大学的小伙伴，这个月生活费有点紧，最近每次去食堂都得先算算这顿能花多少钱？"
+  },
+  {
+    "region": "cn",
+    "topic": "retail",
+    "q": "想找在鞋店上班的人，最近碰到客人试鞋嫌小，帮忙在系统里查过店里还有没有大一码的。"
+  },
+  {
+    "region": "cn",
+    "topic": "buyer",
+    "q": "谁最近去实体店买鞋，挑中了喜欢的款，问了才知道那家店刚好没自己的码？"
+  },
+  {
+    "region": "us",
+    "topic": "receiver",
+    "q": "Has anyone gotten a text or email in the past week saying a package they were expecting at home would arrive a day or two late?"
+  },
+  {
+    "region": "us",
+    "topic": "pickup",
+    "q": "I’d like to talk to folks who recently worked the pickup counter at a store and had to look up an order for a customer who came in to collect it."
+  },
+  {
+    "region": "us",
+    "topic": "shopper",
+    "q": "Has anyone recently gotten a “ready for pickup” email, driven to the store, and waited around while the staff tried to find your order but came up empty?"
+  },
+  {
+    "region": "us",
+    "topic": "hiring",
+    "q": "I’m looking for someone who recently had to reschedule a job interview for their company and find a new time that worked for the candidate and the interviewers in different time zones."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "region": "cn",
+    "topic": "buyer",
+    "q": "能帮我找几位在牛仔裤专卖店试穿过裤子，觉得腰合适但裤腿太长的顾客聊聊吗？"
+  },
+  {
+    "region": "cn",
+    "topic": "buyer",
+    "q": "我想采访在商场女装店买外套时，自己上身试过同款两个尺码的顾客。"
+  },
+  {
+    "region": "cn",
+    "topic": "retail",
+    "q": "我想找服装店的店员聊聊，有谁亲自去库房帮顾客查过一款连衣裙的中码还剩几件？"
+  },
+  {
+    "region": "cn",
+    "topic": "retail",
+    "q": "能帮我找一位给顾客量过腰围、对照尺码表帮顾客选过试穿西裤的男装店导购吗？"
+  },
+  {
+    "region": "us",
+    "topic": "hiring",
+    "q": "Can you find me a recruiting coordinator who walked a candidate through fixing their camera over the phone so they could join a video interview?"
+  },
+  {
+    "region": "us",
+    "topic": "hiring",
+    "q": "I'd like to talk to a recruiter who helped a job applicant switch microphones during a Zoom interview because the panel couldn't hear them."
+  },
+  {
+    "region": "us",
+    "topic": "applicant",
+    "q": "Could I speak with someone whose video call kept dropping while they were interviewing for a job from home?"
+  },
+  {
+    "region": "us",
+    "topic": "applicant",
+    "q": "I'm looking for job candidates who joined a Teams interview and could see the hiring manager talking but couldn't hear a word."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "region": "cn",
+    "topic": "family",
+    "q": "想找今天早上送孩子上学、下午又赶去校门口接孩子放学的家长聊聊。"
+  },
+  {
+    "region": "cn",
+    "topic": "student",
+    "q": "有大学生刚在食堂买午饭时，算了算这周还剩多少饭钱，就把想吃的荤菜换成便宜点的吗？"
+  },
+  {
+    "region": "cn",
+    "topic": "retail",
+    "q": "想采访刚在服装店接待过试衣顾客的店员，顾客想换大一号，店员去库房找了一圈也没货。"
+  },
+  {
+    "region": "cn",
+    "topic": "buyer",
+    "q": "想找今天逛街买裤子的人，刚在试衣间试了条牛仔裤，觉得腰太紧就没买。"
+  },
+  {
+    "region": "us",
+    "topic": "delivery",
+    "q": "Can we talk to a dispatcher who just moved a few afternoon deliveries to another driver's route because someone called out sick?"
+  },
+  {
+    "region": "us",
+    "topic": "receiver",
+    "q": "Who just got a text saying the package they ordered for home is now coming tonight instead of this morning?"
+  },
+  {
+    "region": "us",
+    "topic": "hiring",
+    "q": "I'd like to hear from a recruiter who just checked the hiring manager's calendar and sent a candidate a couple of times to interview."
+  },
+  {
+    "region": "us",
+    "topic": "applicant",
+    "q": "Can you find someone who just got off a video interview for a job they applied for last week?"
+  }
+]

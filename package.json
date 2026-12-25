@@ -1,0 +1,47 @@
+{
+  "name": "wanxiang-persona",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "wrangler dev --local --ip 127.0.0.1 --port 8787",
+    "start": "npm run dev",
+    "test": "node --test test/*.test.mjs",
+    "test:e2e": "node scripts/browser-test.mjs",
+    "export": "node scripts/export.mjs",
+    "deploy": "node scripts/production.mjs && wrangler deploy --config wrangler.production.json --keep-vars",
+    "check": "node scripts/production.mjs && wrangler deploy --dry-run --config wrangler.production.json",
+    "test:editor": "node scripts/query-editor-test.mjs",
+    "test:preview": "node scripts/preview-test.mjs",
+    "test:retail": "node scripts/retail-test.mjs",
+    "test:discovery": "node scripts/discovery-test.mjs",
+    "test:workspace": "node scripts/workspace-test.mjs",
+    "examples": "node scripts/examples.mjs && node scripts/meeting-kit.mjs && node scripts/expert-kit.mjs",
+    "test:experts": "node scripts/expert-test.mjs",
+    "test:field": "node scripts/field-test.mjs",
+    "test:roles": "node scripts/roles-test.mjs",
+    "test:library": "node scripts/library-test.mjs",
+    "test:dual": "node scripts/dual-test.mjs",
+    "build:field-sheet": "node scripts/build-field-pdf.mjs",
+    "ops": "node scripts/owner.mjs",
+    "test:limits": "node scripts/limits-test.mjs",
+    "index:vectors": "node scripts/index-vectors.mjs",
+    "predev": "npm run index:vectors",
+    "predeploy": "npm run index:vectors",
+    "precheck": "npm run index:vectors",
+    "pretest": "node scripts/index-vectors.mjs --verify"
+  },
+  "dependencies": {
+    "stripe": "23.4.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "lucide-static": "^1.96.0",
+    "miniflare": "5.20261217.1",
+    "playwright": "1.66.1",
+    "wrangler": "^4.177.0"
+  }
+}

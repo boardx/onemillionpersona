@@ -1,0 +1,42 @@
+[
+  {
+    "region": "cn",
+    "topic": "buyer",
+    "q": "我想找自己去店里试了两双跑鞋，最后买了更跟脚那双的顾客聊聊，卖鞋的导购就不用了。"
+  },
+  {
+    "region": "cn",
+    "topic": "buyer",
+    "q": "有没有顾客试穿时觉得鞋头挤脚，换大半码才掏钱买的？我想听买鞋人的经历，不找导购。"
+  },
+  {
+    "region": "cn",
+    "topic": "retail",
+    "q": "想采访在鞋店上班的店员，有没有碰上客人看中了样鞋，你得去后仓翻找他穿的那个码？这次不采访来买鞋的顾客。"
+  },
+  {
+    "region": "cn",
+    "topic": "retail",
+    "q": "想找鞋店店员聊聊。店里断码的时候，你有没有帮客人打电话问过别的分店，看那双鞋还有没有 38 码？这次先不找顾客。"
+  },
+  {
+    "region": "us",
+    "topic": "pickup",
+    "q": "I'd like to talk to a store associate who's taken an online order out to someone's car for curbside pickup. Please leave out shoppers picking up their own orders."
+  },
+  {
+    "region": "us",
+    "topic": "shopper",
+    "q": "I'm looking for a shopper who placed an order online and stopped by the store after work to pick it up. I'm not interviewing store employees."
+  },
+  {
+    "region": "us",
+    "topic": "hiring",
+    "q": "Can you find me a recruiter who's had to juggle three managers' calendars to set up a panel interview? Please skip the job seekers."
+  },
+  {
+    "region": "us",
+    "topic": "applicant",
+    "q": "I'd love to hear from a job applicant who had to ask for a different interview time because it overlapped with a shift at work. Leave out anyone on the recruiting team."
+  }
+]

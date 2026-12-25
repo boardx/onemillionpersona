@@ -1,0 +1,50 @@
+[
+  {
+    "region": "cn",
+    "track": "management",
+    "industry": "制造业",
+    "q": "我们厂的夜班一出次品，白班和夜班就互相推，说是对方调错了机器。想模拟采访一位管过生产车间的厂长，问问他会怎么安排交接班，才能让接班的人当场发现问题？"
+  },
+  {
+    "region": "cn",
+    "track": "innovation",
+    "industry": "零售与电商",
+    "q": "我们在网上卖女装，顾客常常一口气买三个尺码，试完退两件。能不能找位做过电商购物体验创新的产品负责人，模拟聊聊怎么用一家店的小批订单试出比尺码表更好用的选码办法？"
+  },
+  {
+    "region": "cn",
+    "track": "management",
+    "industry": "教育",
+    "q": "我们学校这学期来了好几位新老师，原本说好由老教师带，结果大家课表总是对不上。我想模拟访谈一位抓过教学管理的中学校长，问问他怎么排课、分工，才能让新老师每周都有人听课、给反馈？"
+  },
+  {
+    "region": "cn",
+    "track": "innovation",
+    "industry": "餐饮与服务",
+    "q": "我们在写字楼下开快餐店，不少人午休只有半小时，看到排队就走了。我想跟做过餐饮新服务试点的人模拟聊聊，要是让同事们凑一单、分时段到楼下取餐，怎么用一周试出大家愿不愿意一直这么点？"
+  },
+  {
+    "region": "us",
+    "track": "innovation",
+    "industry": "软件与互联网",
+    "q": "People sign up for our project management app, see an empty workspace, and bail. Could I do a mock interview with a software product lead who's tried new ways to onboard users? I want to ask how they'd test the idea of turning a forwarded email into a team's first project before we build the full feature."
+  },
+  {
+    "region": "us",
+    "track": "management",
+    "industry": "物流与供应链",
+    "q": "Our warehouse keeps missing the last carrier pickup, even on days when we're fully staffed. I'd like to do a mock interview with someone who's run a distribution center. How would they figure out where orders get stuck and decide when to move people from picking to packing?"
+  },
+  {
+    "region": "us",
+    "track": "innovation",
+    "industry": "人力资源",
+    "q": "We've got hourly employees who'd love to move into office roles, but most have no idea what those jobs are like. Can I interview a simulated HR leader who's piloted new career development programs? I'd like to ask how we could try out paid, half-day job swaps and tell if they lead to more internal hires."
+  },
+  {
+    "region": "us",
+    "track": "management",
+    "industry": "建筑与设计",
+    "q": "At our architecture firm, clients keep asking for floor plan changes after the engineers have started work. Could we role-play an interview with a principal who's managed a design studio? I want to ask how they'd set up client sign-offs and decide which changes warrant an extra fee."
+  }
+]

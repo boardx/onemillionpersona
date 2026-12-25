@@ -1,0 +1,50 @@
+[
+  {
+    "region": "cn",
+    "track": "management",
+    "industry": "人力资源",
+    "q": "我负责一家人力资源公司的招聘交付团队。最近两个组为了抢同一个候选人的推荐提成，连面试进度都不愿共享。我想请教带过多组猎头顾问的负责人，跨组合作的单子怎么分提成，才能让大家愿意早点把合适的人推荐给别组？"
+  },
+  {
+    "region": "cn",
+    "track": "innovation",
+    "industry": "物流与供应链",
+    "q": "我带着一家城配公司的调度团队，下午经常有临时加单，师傅们最怕跑到半路又被要求掉头。想找做过动态派单试点的同行聊聊，怎么用我们现有的配送记录判断哪些情况下值得给在途车辆改路线？"
+  },
+  {
+    "region": "cn",
+    "track": "management",
+    "industry": "软件与互联网",
+    "q": "我是做企业协作软件的研发负责人。每次线上出故障，几个负责不同模块的小组都在排查，却没人敢拍板回滚。想请教管过多团队值班的技术负责人，故障刚发生、还没查明原因时，怎么确定谁有权做这个决定？"
+  },
+  {
+    "region": "cn",
+    "track": "innovation",
+    "industry": "建筑与设计",
+    "q": "我在建筑设计院带旧楼改造组，现场复尺经常漏掉梁下的管线，出图后还得返工。想找在老楼项目上用过手持三维扫描的设计师，第一次试用该怎么跟人工测量做对比，才能看出它能不能减少这类漏测？"
+  },
+  {
+    "region": "us",
+    "track": "innovation",
+    "industry": "制造业",
+    "q": "I run quality control at a plant that makes aluminum trim. We're considering cameras to catch scratches, but the finish varies from batch to batch. I'd like to talk to an engineer who's put automated inspection on a similar line. How would you set up a trial to see how often the cameras flag good parts?"
+  },
+  {
+    "region": "us",
+    "track": "management",
+    "industry": "零售与电商",
+    "q": "I oversee a group of sporting goods stores. My store managers are reluctant to fill online orders because those sales don't count toward their bonuses. I'd like to hear from a retail leader who's changed how stores get credit for online sales. What worked when two stores split a single order?"
+  },
+  {
+    "region": "us",
+    "track": "innovation",
+    "industry": "教育",
+    "q": "I lead the tutoring center at a community college. We're thinking of offering drop-in video tutoring in the evenings for students who work during the day. I'd like to ask someone who's piloted this at another college how they figured out whether they were reaching students who'd never used tutoring before."
+  },
+  {
+    "region": "us",
+    "track": "management",
+    "industry": "餐饮与服务",
+    "q": "I manage a busy brunch restaurant. By the time I get to a table to approve a replacement meal, the rest of the party is usually done eating. I'd like to talk to a restaurant operator who's given servers more discretion. Where did you draw the line on what a server could send back for a remake without getting a manager involved?"
+  }
+]

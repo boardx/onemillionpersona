@@ -1,0 +1,42 @@
+[
+  {
+    "region": "cn",
+    "topic": "family",
+    "q": "想访谈最近一个月碰到过临时加会、赶不上幼儿园放学的人。最好是平时自己接娃，那天得一边开会一边在家里群里问谁能去接。"
+  },
+  {
+    "region": "cn",
+    "topic": "student",
+    "q": "找几个这学期给小组展示做过课件的同学聊聊。生活费有限，碰上喜欢的 PPT 模板要开会员才能下载，最后是怎么解决的？"
+  },
+  {
+    "region": "cn",
+    "topic": "buyer",
+    "q": "有没有上周末去商场看中一双鞋，想上脚试试才发现店里没自己穿的码的人？想了解当时是等调货、换款，还是直接走了。"
+  },
+  {
+    "region": "cn",
+    "topic": "retail",
+    "q": "想找平时在鞋店上班、客人说这双有点挤时会去后仓翻大半码，找不到还得查附近分店余货的人。希望能讲讲最近接待的一单。"
+  },
+  {
+    "region": "us",
+    "topic": "applicant",
+    "q": "Looking for folks who applied for a remote job and had to ask for a different interview slot after realizing the invite was in Eastern time and they'd be taking the call at 6 a.m. out West."
+  },
+  {
+    "region": "us",
+    "topic": "hiring",
+    "q": "Can we talk to someone who had to move a candidate's interview across time zones last week? We want the person who checked the panel's calendars and sent the revised invite, not a panelist."
+  },
+  {
+    "region": "us",
+    "topic": "receiver",
+    "q": "I'd like to talk to people who ordered something online and got a text saying their package would arrive a day late. What did they do after reading it, especially if they needed the item that night?"
+  },
+  {
+    "region": "us",
+    "topic": "delivery",
+    "q": "Looking for someone who sees that a package will miss its delivery window and has to send the customer a heads-up before the end of their shift, even when there's no new ETA yet."
+  }
+]

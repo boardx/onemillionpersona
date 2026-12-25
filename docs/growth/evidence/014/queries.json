@@ -1,0 +1,42 @@
+[
+  {
+    "region": "cn",
+    "topic": "family",
+    "q": "我们在做放学提醒，想问问平时自己接送孩子的家长，学校临时提前放学时，你更希望手机马上响起来，还是等算好路上要花的时间，到该出门时再提醒你？"
+  },
+  {
+    "region": "cn",
+    "topic": "student",
+    "q": "校园食堂的小程序首页只能放一项优惠。我想听听每个月生活费都得省着花的大学生怎么选，你会为了多省几块钱提前买一周的套餐，还是宁愿每天领一张面额小点的饭券？"
+  },
+  {
+    "region": "cn",
+    "topic": "retail",
+    "q": "我想请教一下在服装店帮顾客找尺码的导购，顾客试穿后说腰有点紧，你希望手里的查货器先显示这款大一码的裤子放在哪儿，还是先推荐腰围更宽松的其他款？"
+  },
+  {
+    "region": "cn",
+    "topic": "buyer",
+    "q": "我们在改试衣间的自助屏，想了解进店给自己挑衣服的顾客怎么选尺码。要是同一件外套你穿中号有点挤，大号又怕太松，你会先看两个码的实际尺寸对比，还是直接按一下让人送来大号试试？"
+  },
+  {
+    "region": "us",
+    "topic": "delivery",
+    "q": "I'm designing a dispatch screen for the person who reassigns deliveries when a driver falls behind. If that's your job, would you want to move the remaining stops to a nearby driver in one click or review each stop before handing it off?"
+  },
+  {
+    "region": "us",
+    "topic": "receiver",
+    "q": "We're deciding when to send a delay alert. If you're at home waiting for a package you ordered, would you want a heads-up as soon as it looks like it might be late, or would you rather wait until we have a new delivery window?"
+  },
+  {
+    "region": "us",
+    "topic": "pickup",
+    "q": "I'm working on the handheld app for store associates who bring out online orders. When a customer walks up to the pickup counter, would it save you more time to scan a code on their phone or have their order pulled up automatically when they check in from the parking lot?"
+  },
+  {
+    "region": "us",
+    "topic": "shopper",
+    "q": "We're choosing what to put at the top of the pickup email. When you go into a store to pick up something you bought online, would you rather see directions to the pickup desk first or have the barcode ready to show as soon as you open the email?"
+  }
+]

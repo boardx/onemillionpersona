@@ -1,0 +1,14 @@
+[
+  {"region":"cn","topic":"family","q":"一开会就赶不上放学，临时得让家里人去接娃的家长有吗？"},
+  {"region":"cn","topic":"family","q":"想跟夫妻俩轮着接送孩子上学的人聊聊，先不找托管班老师。"},
+  {"region":"cn","topic":"student","q":"想采访还在念大学、每个月生活费不太够，做作业会先找免费软件的人。"},
+  {"region":"cn","topic":"student","q":"只聊在校生，手头紧，开个会员还得算算这周饭钱够不够的那种。"},
+  {"region":"cn","topic":"retail","q":"谁在鞋店当过导购，碰到客人要的码架上没有，得去后仓翻一圈？"},
+  {"region":"cn","topic":"buyer","q":"找自己逛店买鞋的人，不找卖鞋的。平时穿的号挤脚，大一号又断货，最后买了吗？"},
+  {"region":"us","topic":"receiver","q":"Who was waiting on a package at home when a text came in saying it wouldn't make it today?"},
+  {"region":"us","topic":"delivery","q":"Looking for dispatchers who have to break the news to customers when a delivery truck falls behind."},
+  {"region":"us","topic":"pickup","q":"I want the folks behind the pickup counter who had to hunt down an online order while the customer waited."},
+  {"region":"us","topic":"shopper","q":"Anyone drive to the store after the ready email and leave without their order? Buyers only, no employees."},
+  {"region":"us","topic":"hiring","q":"Who handles moving a candidate's job interview when the panel is on Pacific time and the candidate is on Eastern time? Skip the job seekers."},
+  {"region":"us","topic":"applicant","q":"Looking for job seekers who had to ask for a new interview slot after mixing up time zones, not the recruiting team."}
+]
