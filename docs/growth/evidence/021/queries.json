@@ -1,0 +1,42 @@
+[
+  {
+    "region": "cn",
+    "topic": "retail",
+    "q": "顾客来店里试鞋，偏偏想要的尺码卖光了，能帮我找个经常碰上这事的店员聊聊吗？"
+  },
+  {
+    "region": "cn",
+    "topic": "buyer",
+    "q": "我想听听专程跑去试鞋、到了才听店员说没自己那个码的顾客后来怎么买的，能找到这样的人吗？"
+  },
+  {
+    "region": "cn",
+    "topic": "retail",
+    "q": "有没有在鞋店上班的导购愿意讲讲，客人试完鞋想换大半码，店里又缺码时，自己一般怎么处理？"
+  },
+  {
+    "region": "cn",
+    "topic": "buyer",
+    "q": "有没有去实体店试鞋碰上断码的顾客，愿意说说店员提议从别家店调货时，自己是怎么决定要不要等的？"
+  },
+  {
+    "region": "us",
+    "topic": "shopper",
+    "q": "Can I talk to someone who went to pick up an online order at the store and had to wait while an employee tracked it down?"
+  },
+  {
+    "region": "us",
+    "topic": "pickup",
+    "q": "Could you put me in touch with a store employee who checks the back when a customer shows up for pickup and their order isn't on the shelf?"
+  },
+  {
+    "region": "us",
+    "topic": "applicant",
+    "q": "Can you find me a job seeker who's had to ask a recruiter to reschedule an interview at the last minute?"
+  },
+  {
+    "region": "us",
+    "topic": "hiring",
+    "q": "I'd love to hear from a recruiter who's had to line up a new interview time for a candidate who couldn't make the original slot."
+  }
+]
