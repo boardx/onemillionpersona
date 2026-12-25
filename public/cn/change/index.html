@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>临时换人接孩子、买教材，先问谁？免费访谈练习 · 万象 Persona</title>
+  <meta name="description" content="用六个独立合成案例练习访谈。区分临时请人代接与亲自接手的家长，询问学生怎样比较二手教材、讲义彩印和单本邮费。免费查看回答、反例和核实方法，下载 TXT 提纲。">
+  <link rel="canonical" href="https://viewx.us/cn/change/">
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="./lab.css">
+  <script type="module" src="./lab.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/?src=cn-library#scan/family"><img src="/mark.svg" alt="" width="34" height="34">万象 Persona</a>
+    <a class="back" href="/?src=cn-library#scan/family">回到画像库 <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <div class="intro">
+      <div>
+        <p class="kicker">免费访谈练习　/　6 个独立合成案例</p>
+        <h1>接孩子、买教材，先问谁？</h1>
+        <p class="lead">选一位当事人，读完问题，想想还缺谁的说法。</p>
+      </div>
+      <svg class="drawing" viewBox="0 0 256 124" aria-hidden="true" fill="none" stroke="#185d4d" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9">
+        <path d="M15 105h227M60 12h142" stroke="#a1bcae" stroke-width="1" stroke-dasharray="2 5"/>
+        <g transform="rotate(-8 86 64)">
+          <rect x="29" y="22" width="100" height="81" rx="9" fill="#9dcfbf"/>
+          <rect x="29" y="22" width="100" height="77" rx="9" fill="#fff"/>
+          <path d="M29 43V31q0-9 9-9h82q9 0 9 9v12Z" fill="#c1ec93"/>
+          <path d="M50 15v14m57-14v14" stroke-width="4"/>
+          <path d="M43 56h8m10 0h8m10 0h8m10 0h8M43 70h8m10 0h8M43 84h8m10 0h8" stroke="#7ba293" stroke-width="3"/>
+          <circle cx="86" cy="78" r="13" fill="#126b55"/>
+          <path d="m80 78 4 4 8-9" stroke="#fff" stroke-width="2.7"/>
+        </g>
+        <g transform="rotate(8 172 78)">
+          <path d="M114 50q30-11 56 2 27-13 57-2v59q-30-10-57 2-26-12-56-2Z" fill="#add9c8"/>
+          <path d="M118 44q27-10 52 3 24-13 52-3v59q-27-10-52 3-26-13-52-3Z" fill="#fff"/>
+          <path d="M170 47v59M118 44q27-10 52 3v59q-26-13-52-3Z" fill="#eaf4ec"/>
+          <path d="M130 58q12-3 29 2m-29 8q12-3 29 2m-29 8q12-3 19 0m32-17 9-2m-9 12q15-5 30-3m-30 13q15-5 30-3m-30 13 19-4" stroke="#79a192"/>
+          <path d="M197 40v23l6-5 6 5V40Z" fill="#c1ec93"/>
+        </g>
+        <path d="M167 15v12m-6-6h12m10 8 6-8" stroke="#699780"/>
+      </svg>
+    </div>
+
+    <noscript>家人答应代接后，谁能核实老师是否收到通知？二手教材题号相同，谁能确认练习内容？启用 JavaScript 后可以切换案例、查看回答和下载提纲。</noscript>
+    <div class="exercise" id="exercise" hidden>
+      <section class="picker" aria-label="选择场景和当事人">
+        <div class="switch" role="group" aria-label="选择场景">
+          <button type="button" data-role="family" aria-pressed="true">临时代接</button>
+          <button type="button" data-role="student" aria-pressed="false">课程开支</button>
+        </div>
+        <div id="choices" role="group" aria-label="选择合成角色"></div>
+      </section>
+      <article aria-labelledby="speaker">
+        <div class="prompt" aria-live="polite" aria-atomic="true">
+          <div class="line">
+            <h2 id="speaker"></h2>
+            <span id="case-id"></span>
+          </div>
+          <p id="task"></p>
+          <p id="question"></p>
+        </div>
+        <button id="reveal" type="button" aria-controls="answer" aria-expanded="false">
+          <span id="toggle-label">免费查看合成回答</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div id="answer" hidden>
+          <h3>合成回答</h3>
+          <blockquote id="reply"></blockquote>
+          <div class="exception">
+            <h3>留意反例</h3>
+            <p id="contrast"></p>
+          </div>
+          <h3>再找谁核实</h3>
+          <p id="check"></p>
+        </div>
+        <div class="save">
+          <button type="button" id="download">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+            下载访谈提纲 · TXT
+          </button>
+          <span>含问题、核实方法和笔记空行</span>
+        </div>
+      </article>
+    </div>
+    <p class="note">人物和回答均为虚构，不能用作真人证言。本页练习和下载免费，不扣研究轮次，不上传内容。</p>
+    <section class="more" aria-labelledby="more-title">
+      <div>
+        <h2 id="more-title">想继续做多轮研究？</h2>
+        <p>工作台需另选画像、重新拟题，不会带入本页案例。每组提交一个问题计 1 轮，每次追问再计 1 轮。每月免费 8 轮，另购 20 轮为 19 美元，一次付清。</p>
+      </div>
+      <a id="workspace" href="/?src=cn-library#scan/family">去工作台选人 <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+</body>
+</html>

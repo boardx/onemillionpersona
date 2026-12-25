@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Free interview question checker for UX research | Wanxiang Persona</title>
+  <meta name="description" content="Check an English interview question for leading words, yes/no framing and hypothetical answers. Get an example for your next real user interview. Free, private and in your browser.">
+  <link rel="canonical" href="https://viewx.us/us/probes/">
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="checker.css">
+  <script type="module" src="checker.js"></script>
+</head>
+<body>
+  <header><a class="brand" href="/us/"><img src="/mark.svg" width="32" height="32" alt=""> Wanxiang Persona</a><a href="/us/library/">US profiles ↗</a></header>
+  <main>
+    <section class="hero">
+      <p class="kicker">INTERVIEW PREP &nbsp; / &nbsp; WORDING</p>
+      <h1>Are you hinting at <em>the answer?</em></h1>
+      <p>Check a question before you ask it. Start with an example or paste your own.</p>
+    </section>
+    <div class="work">
+      <section class="editor">
+        <label for="question">Your interview question</label>
+        <textarea id="question" rows="5" maxlength="600" aria-describedby="privacy" placeholder="Type an English question…" spellcheck="false">Would a faster pickup alert make your next visit easier?</textarea>
+        <div class="row"><button id="clear">Clear</button><span id="count"></span></div>
+        <p class="small" id="privacy">Local rules only. Your text stays in this tab. Leave out names and order details.</p>
+        <h2>Try a different example</h2>
+        <div class="samples" aria-label="Examples">
+          <button data-example="pickup">Store pickup</button>
+          <button data-example="delay">Late parcel</button>
+          <button data-example="hiring">Job interview</button>
+        </div>
+      </section>
+      <section class="review" aria-label="Question review">
+        <h2 id="result" role="status"></h2>
+        <ul id="flags"></ul>
+        <div id="revision">
+          <h3>A starting point</h3>
+          <p id="alternative"></p>
+          <div class="row">
+            <button id="use">Try this wording</button>
+            <button id="copy">Copy example</button>
+          </div>
+          <small id="feedback" role="status"></small>
+        </div>
+        <noscript>Enable JavaScript for local checks. Ask about one recent event and let the person describe what happened first.</noscript>
+      </section>
+    </div>
+    <p class="limits">Checks English phrases, closed openings, predictions and multiple questions. It can miss context. Try your wording with a real participant before a study.</p>
+    <aside>
+      <div><b>Who would you interview?</b><p id="demo-description">Compare a store employee and a shopper in two fictional pickup cases.</p></div>
+      <nav aria-label="Free interview practice">
+        <a id="screen" href="/us/library/?demo=pickup&amp;screen=1">Screen candidates →</a>
+        <a id="try" href="/us/library/?demo=pickup&amp;probe=1">Try a follow-up →</a>
+      </nav>
+    </aside>
+  <details class="handoff"><summary>Can two teams confirm the same handoff?</summary><p>A store marks a bag ready. The shopper arrives before it reaches the shelf. Compare the two timelines without assuming that the alert caused the wait.</p><dl><dt>Ask the person at the counter</dt><dd>When did you first see the pickup request? What did you check before handing over the order?</dd><dt>Ask the person collecting the order</dt><dd>What did you do after the message arrived? What happened when you reached the counter?</dd></dl><p>Try this with a fictional order. Mark missing times as unknown. Avoid recording order numbers or names.</p><a id="role-rehearsal" href="/us/library/?demo=pickup&amp;screen=1">Compare pickup screeners →</a></details>
+</main>
+  <footer><span>万象 Persona · No sign-in or research rounds needed</span><a href="/us/video/">Video interview practice ↗</a><a href="/us/pickup/">Pickup field guide ↗</a></footer>
+</body></html>

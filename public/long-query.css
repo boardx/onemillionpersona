@@ -1,0 +1,13 @@
+#find.editing-query,.query-box.editing-query,.long-query[hidden],.long-query:not(.expanded)>:not(:first-child),.long-query.expanded>:first-child{display:none}
+.long-query{display:flex;justify-content:flex-end;align-items:center;gap:8px;flex-wrap:wrap;margin:5px 0 8px}
+.long-query button{padding:6px 9px;color:#116657;font-size:13px;line-height:1.3;border:none;background:transparent;border-radius:9px;font-weight:550}
+.long-query button:hover{background:#e2f3ed}
+.long-query.expanded{background:white;padding:12px;border:1px solid #97bcb0;border-radius:14px;box-shadow:0 2px 14px #18352b0c}
+.long-query.expanded textarea{width:100%;resize:vertical;padding:8px 9px;font:inherit;line-height:1.5;font-size:16px;min-height:116px;border:1px solid #d3e5de;border-radius:9px;color:#18352b}
+.long-query.expanded textarea:focus{outline:2px solid #5a9a84;outline-offset:0}
+.long-query.expanded span{font-size:13px;color:#50665d;margin-right:auto}
+.long-query.expanded textarea[aria-invalid=true]+span{color:#a2390c}
+.long-query.expanded .apply-query{color:white;background:#116657;padding:10px 16px}
+.long-query.expanded .apply-query:disabled{opacity:.5}
+#find+.long-query{max-width:700px;margin:-6px auto 14px}
+#find+.long-query.expanded{margin:16px auto 14px}

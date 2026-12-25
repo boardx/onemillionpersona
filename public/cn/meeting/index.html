@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="会议纪要工具如何做定价访谈？修改月费，对照自费、部门审批、低频和店铺采购四种合成画像。免费下载离线访谈提纲。">
+<title>AI 会议纪要定价访谈提纲 · 万象 Persona</title>
+<link rel="canonical" href="https://viewx.us/cn/meeting/">
+<link rel="icon" href="/mark.svg">
+<link rel="stylesheet" href="kit.css">
+<script defer src="kit.js"></script>
+</head>
+<body>
+<header><nav><a href="/" class="brand"><img alt="" width="32" height="32" src="/mark.svg">万象 Persona</a><a href="/us/" lang="en">US guide ↗</a></nav></header>
+<main>
+<section class="intro">
+<div class="prompt">
+<p class="kicker">中国市场　/　定价访谈</p>
+<h1>AI 会议纪要，<br><em>谁来买单？</em></h1>
+<p>先问上一次会议怎么做，再问谁能批准采购。用 4 个虚构场景预演，带着 6 个问题去访谈真人。</p>
+<label for="price">假设报价</label>
+<div class="money"><span>¥</span><input id="price" inputmode="decimal" type="text" value="39" maxlength="7" autocomplete="off" aria-describedby="unit err"><span id="unit">元 / 人 / 月</span></div>
+<p id="err" role="alert" hidden>请输入 0.01 到 9999.99 元，最多两位小数。</p>
+<div class="actions"><button class="primary" id="download">下载离线提纲 <span aria-hidden="true">↓</span></button><a href="#guide">查看六问 ↓</a></div>
+<small>HTML 单文件 · 含自定义价格，提前保存后可断网使用</small>
+<a class="paper-copy" href="/cn/meeting/field-sheet.pdf" download>一页纸访谈表 ↓ <span>PDF · 39 元示例 · 适合打印</span></a>
+</div>
+<section class="panel">
+<h2>换个角色看顾虑</h2>
+<div id="people" role="group" aria-label="切换合成画像"><button aria-pressed="true" aria-label="林知夏，个人自付"><img width="56" height="56" src="/assets/person-1.webp" alt="">个人自付</button><button aria-pressed="false" aria-label="陈宇航，部门审批"><img width="56" height="56" src="/assets/person-2.webp" alt="">部门审批</button><button aria-pressed="false" aria-label="许念，偶尔使用"><img width="56" height="56" src="/assets/person-3.webp" alt="">偶尔使用</button><button aria-pressed="false" aria-label="周亦辰，店铺采购"><img width="56" height="56" src="/assets/person-4.webp" alt="">店铺采购</button></div>
+<div id="detail" aria-live="polite"><article ><h3>林知夏 <span>· 上海 · 品牌设计师</span></h3>
+<p>我每周跟客户开改稿会，一页稿子有时要改几轮。我用腾讯会议逐字稿对照画板批注，先看免费额度够不够。</p>
+<p><strong>谁付钱</strong>　如果另买工具，费用我自己出。</p>
+<p><strong>顾虑</strong>　客户临时改口，我怕摘要把已经撤回的修改也算进去。</p>
+<aside><b>问真人</b><p>上次客户改口之后，你怎么核对每页图稿最后要改什么？</p></aside>
+<details class="field-trial"><summary>对照演练与反例</summary><p>用虚构对话「换蓝底」「还是白底」，对照画板批注与新工具的结论。</p><p>如果只有新工具仍要求换蓝底，它反而会增加返工。</p></details></article><article hidden><h3>陈宇航 <span>· 深圳 · 软件工程师</span></h3>
+<p>我每周参加硬件研发排期会，之后要把交期发给供应商。我用公司配的飞书妙记和项目看板，团队不用再买一套工具。</p>
+<p><strong>谁付钱</strong>　我只能提申请，部门审批后由公司付款。</p>
+<p><strong>顾虑</strong>　如果自动发出整份纪要，供应商可能看到还没发布的型号。</p>
+<aside><b>问真人</b><p>上次把排期发给供应商前，你们核对了什么？如果要买新工具，谁能批准？</p></aside>
+<details class="field-trial"><summary>对照演练与反例</summary><p>用含内部型号的虚构排期表，对照看板和新工具的供应商视图。</p><p>如果只有新工具向供应商显示内部型号，就不能直接分享排期。</p></details></article><article hidden><h3>许念 <span>· 成都 · 大学生</span></h3>
+<p>校广播站偶尔开播客选题会，我要把选题分给同学。我先用腾讯会议免费版，散会后在微信群发分工表。</p>
+<p><strong>谁付钱</strong>　要是免费额度不够，额外费用得我自付。</p>
+<p><strong>顾虑</strong>　有的月份没有节目要录，我不想一直交月费。</p>
+<aside><b>问真人</b><p>上个月你整理了几场选题会的分工？当时用了什么办法，花了多少钱？</p></aside>
+<details class="field-trial"><summary>对照演练与反例</summary><p>用一场虚构选题会，计时比较免费版和新工具整理分工的速度。</p><p>如果免费版没漏掉负责人且用时更短，买月卡也省不了时间。</p></details></article><article hidden><h3>周亦辰 <span>· 杭州 · 电商创业者</span></h3>
+<p>我每周跟客服复盘退货，散会后要把问题分到具体货号和负责人。我把微信群里的反馈填进共享表格，现有办法不用另付软件费。</p>
+<p><strong>谁付钱</strong>　我能决定是否从店铺经费里买工具。</p>
+<p><strong>顾虑</strong>　同款不同色的货号要是记串了，还得找客服逐条核对。</p>
+<aside><b>问真人</b><p>上次退货复盘结束后，谁把结论填进表里，又是怎样核对的？</p></aside>
+<details class="field-trial"><summary>对照演练与反例</summary><p>用两个相似货号的虚构退货单，对比手填与新工具填表及纠错的总耗时。</p><p>如果新工具记反了两个货号的负责人，纠错后比手填更慢，就没省工。</p></details></article></div>
+<a id="try" class="next" href="/?src=cn-notes#try/price">在线试访这 4 人 →</a>
+<small>打开可编辑的草稿，确认提交后使用 1 轮。合成回答仅供形成假设。</small>
+</section></section>
+<section id="guide"><div><p class="kicker">真人访谈　/　15 分钟</p><h2>前 3 问，先不提价格</h2><p>先说明访谈目的，征得同意。可以跳过任何问题，不要收集姓名、录音、发票或公司机密。</p><p>记录对方做过的事。把“准备申请”和“实际报销”分开记。</p></div>
+<ol id="questions"><li><h3>还原上次会议</h3><p>上次散会后，谁需要看到什么结果？能带我从散会走到发出结果那一步吗？</p></li><li><h3>看现有替代</h3><p>过去 30 天有几次需要纪要？当时用的什么工具或公司账号？遇到额度限制时怎么处理？</p></li><li><h3>找出权限和风险</h3><p>哪一处最需要核对？哪些人有权录音，谁能同意把内容交给另一款工具？</p></li><li><h3>再展示报价</h3><p>假设一款工具能把转写稿整理为摘要和待办，每人每月 <b data-month>39</b> 元。回到刚才的会议，你会怎么处理？为什么？</p></li><li><h3>追踪实际支出</h3><p>上一次加购工作软件，谁批准、谁先付、最后报销了多少？这次哪一步可能不同？</p></li><li><h3>核对续费理由</h3><p>三个月共 <b data-quarter>117</b> 元。最清闲的那个月，你会用几次？上个项目结束后，类似订阅是怎么处理的？</p></li></ol></section>
+<section id="recruit">
+<div><p class="kicker">访谈结束后</p><h2>下一组该找谁？</h2><p>按刚才的观察，去中国画像库找一组人对照。匹配的是行为线索，还需要核实他们是否开会。</p>
+<small>联网打开向量搜索，可沿用有效报价。不会上传笔记或消耗轮次。</small></div>
+<div class="branches"><a href="/?src=cn-notes#find/manual"><span>手填已经够快<small>查找「共享表格」</small></span>→</a><a href="/?src=cn-notes#find/free"><span>免费版能完成<small>查找「免费替代」</small></span>→</a><a href="/?src=cn-notes#find/rare"><span>不是每月都用<small>查找「低频使用 按次付费」</small></span>→</a><a href="/?src=cn-notes#find/handoff"><span>还得核对货号<small>查找「电商 订单管理」</small></span>→</a></div>
+</section>
+</main>
+<footer><p>万象 Persona · 合成画像不代表真实用户或市场比例</p><a href="/?src=cn-notes#billing">研究包 US$19 / 20 轮 ↗</a></footer>
+
+</body></html>

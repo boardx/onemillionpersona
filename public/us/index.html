@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI meeting note taker pricing interview guide | Wanxiang Persona</title>
+  <meta name="description" content="Build a free pricing interview guide for an AI meeting note taker. Compare four US buyer scenarios, set a monthly price and download a neutral script for real interviews.">
+  <meta name="theme-color" content="#125e50">
+  <link rel="canonical" href="https://viewx.us/us/">
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/us/notes.css">
+  <script type="module" src="/us/notes.js"></script>
+</head>
+<body>
+  <header><div class="wrap">
+    <a class="brand" href="/us/"><img src="/mark.svg" alt="" width="34" height="34">Wanxiang Persona</a>
+    <nav aria-label="Page"><a href="#guide">Interview guide</a><a href="#panel">US panel</a><a href="/us/experts/">Expert review</a><a href="#plans">Plans</a></nav>
+  </div></header>
+  <main class="wrap">
+    <div class="hero">
+      <section class="intro">
+        <p class="kicker">Pricing research &nbsp; / &nbsp; United States</p>
+        <h1>Who would pay for an <em>AI meeting note taker?</em></h1>
+        <p>Set a monthly price. Compare four ways people handle meeting notes, then take a neutral interview guide to real customers.</p>
+        <label for="price">Monthly price per person</label>
+        <div class="price"><span>$</span><input id="price" type="text" value="12" inputmode="decimal" maxlength="7" autocomplete="off" aria-describedby="price-info invalid"><span id="price-info">USD / month</span></div>
+        <p id="invalid" role="alert" hidden>Enter a price from $0.01 to $9,999.99 with up to two decimal places.</p>
+        <div class="actions">
+          <button id="download" type="button" disabled>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+            Download guide · TXT
+          </button>
+          <a href="#guide">Preview guide ↓</a>
+        </div>
+        <small>Free download. No sign-in or research credits required.</small>
+        <noscript>Please enable JavaScript to build the guide.</noscript>
+      </section>
+      <section id="panel" class="paper">
+        <div class="panel-head"><h2>Four buyer scenarios</h2><span>Synthetic</span></div>
+        <p class="sub">Choose a buyer below or <a href="/us/library/">compare other US profiles ↗</a></p>
+        <div id="profiles" role="group" aria-label="US buyer scenarios"></div>
+        <div id="detail" aria-live="polite"><p>Loading fictional profiles…</p></div>
+        <button type="button" id="try" disabled>Simulate all four · 1 round →</button>
+        <small>One click saves four simulated answers and uses 1 research round. You get 8 free rounds a month. No payment is initiated. <a href="#plans">How rounds work</a></small>
+        <p id="notice" role="status" hidden></p>
+      </section>
+    </div>
+    <section id="results" tabindex="-1" hidden>
+      <p class="kicker">Synthetic responses · US panel</p>
+      <div class="section-head">
+        <h2 id="result-title">Four perspectives</h2>
+        <button id="download-results" type="button">Download results · TXT</button>
+      </div>
+      <p id="asked"></p>
+      <p class="sub">These fictional answers come from profile rules. In a real interview, ask the question first. Watch the participant try the task, then look for evidence against the prediction.</p>
+      <nav aria-label="After your simulation"><a href="#guide">Interview guide ↓</a><a href="#plans">Estimate rounds &amp; cost ↓</a></nav>
+      <div id="answers"></div>
+    </section>
+    <section id="guide">
+      <div>
+        <p class="kicker">Field guide &nbsp; / &nbsp; 20 minutes</p>
+        <h2>Ask about the last meeting first.</h2>
+        <p>Keep the price out of the conversation until you know what happened, what it cost and who made the decision.</p>
+        <p class="sub">Would a faster alert solve the problem? A store may send it before the order is actually ready. <a href="/us/library/?demo=pickup&amp;decision=1">Compare two fictional pickup decisions</a> and write down what would change your mind before testing a price.</p>
+        <p class="sub">Speak to people in all four situations. Include someone who stopped using a paid tool. Avoid collecting names, audio or confidential meeting details.</p>
+      </div>
+      <ol id="questions"></ol>
+    </section>
+    <section id="plans" aria-labelledby="plans-heading">
+      <p class="kicker">Wanxiang research rounds</p>
+      <h2 id="plans-heading">How many rounds do you need?</h2>
+      <p>One question to the whole panel uses one round. Each follow-up uses another. A study can have up to 8 rounds. You can start another study with your remaining rounds.</p>
+      <div class="plan-grid">
+        <div class="options">
+          <section>
+            <h3>Free <span>8 rounds a month</span></h3>
+            <p>Use up to 4 profiles per panel. Your allowance resets on the first day of each month at 00:00 UTC. Guide and results downloads use no rounds.</p>
+          </section>
+          <section>
+            <h3>US$19 once <span>20 extra rounds</span></h3>
+            <p>No subscription or automatic renewal. Free rounds are used first. Unused prepaid rounds carry over in this workspace. A positive prepaid balance unlocks panels of up to 12 profiles in the full workspace.</p>
+          </section>
+          <small>This page always uses four rule-based profiles. In the full workspace, model access is shared across the site, with up to 20 calls per day. A pack does not raise that limit. Rule-based fallback rounds count too.</small>
+        </div>
+        <section class="calculator paper" aria-labelledby="estimate-heading">
+          <h3 id="estimate-heading">Plan the rest of this month</h3>
+          <label for="rounds">How many more rounds do you want to run?</label>
+          <input id="rounds" type="number" min="1" max="999" step="1" value="4" inputmode="numeric" aria-describedby="assumption">
+          <small id="assumption">Estimate for a fresh workspace with 8 free rounds and no prepaid balance.</small>
+          <details>
+            <summary>Adjust available rounds</summary>
+            <div class="balances">
+              <label>Free rounds left<input id="free-left" type="number" min="0" max="8" step="1" value="8" inputmode="numeric"></label>
+              <label>Prepaid rounds left<input id="prepaid-left" type="number" min="0" max="99999" step="1" value="0" inputmode="numeric"></label>
+            </div>
+          </details>
+          <output id="estimate" for="rounds free-left prepaid-left" aria-live="polite"></output>
+          <small>For panels of up to four. Changing this estimate uses no rounds and does not place an order.</small>
+        </section>
+      </div>
+      <div class="billing-note">
+        <div>
+          <h3>Before you buy</h3>
+          <p>The workspace and billing flow are in Chinese. Before checkout, save your workspace recovery key in a password manager. It appears once and gives full access. You’ll need it to recover reports and credits after clearing cookies or changing devices.</p>
+        </div>
+        <a id="billing-details" href="/?src=us-notes#billing">View billing details in Chinese ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div><h2>Continue in your workspace</h2>
+      <p>Open your saved studies in the Chinese workspace using this browser.</p></div>
+    <nav aria-label="Chinese workspace"><a href="/cn/meeting/" lang="zh-CN">万象 · 中文提纲 ↗</a><a href="/?src=us-notes#projects">Saved studies ↗</a><a href="#plans">Plans &amp; credits ↑</a></nav>
+  </footer>
+</body>
+</html>

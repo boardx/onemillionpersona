@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>专家访谈招募甄别题生成器 · 8 个行业的管理与创新经历 | 万象 Persona</title>
+<meta name="description" content="面向用研团队和咨询顾问的真人专家访谈甄别题。按行业选管理或创新经历，生成可复制的电话初筛问题、案例追问和排除条件。免费离线使用。">
+<link rel="canonical" href="https://viewx.us/cn/screen/">
+<link rel="stylesheet" href="./screen.css">
+<script type="module" src="./screen.js"></script>
+</head>
+<body>
+<header><a class="brand" id="home" href="/?src=cn-screen#experts">
+<svg width="33" height="33" viewBox="0 0 44 44" aria-hidden="true"><path fill="#117866" d="M4 24C0 13 9 3 19 3c6 0 10 3 13 7-8-1-15 4-17 11s0 15 6 19C12 40 6 35 4 24Z"/><path fill="#174a42" d="M22 34c-7-9-1-22 10-22 5 0 9 5 9 12 0 10-8 16-16 16l-3-6Z"/><circle fill="#c1ec93" cx="26.9" cy="22.7" r="4.6"/><path fill="#c1ec93" d="M21 32c1.8-5.3 10.5-5.1 11.8.8 1 4.7-1 6.2-7.8 7.2Z"/><circle fill="white" cx="12.6" cy="15.1" r="3.8"/></svg>
+万象 Persona</a><a href="/cn/experts/" id="guide">行业访谈提纲 ↗</a></header>
+<main>
+<section class="intro">
+<div><p class="kicker">真人访谈准备　/　8 个行业 · 16 组题</p>
+<h1>专家招募甄别题生成器</h1>
+<p>先问最近一次亲手做过的事，再决定要不要约访。</p></div>
+<button id="download">下载离线工具 ↓</button>
+</section>
+<noscript><p>先请对方回忆一次可以公开讨论的实际经历，省略个人和企业信息。接着问哪一步由本人核实、依据什么做判断、有没有过例外。涉及保密内容就停止。可直接<a href="/cn/experts/outlines.txt" download>下载 8 份行业提纲</a>。切换行业与离线工具需要 JavaScript。</p></noscript>
+<section class="work">
+<div class="inputs">
+<div class="line"><h2>选择招募条件</h2><button id="reset">重置核对</button></div>
+<label for="industry">行业</label><select id="industry"></select>
+<fieldset><legend>目标经历</legend>
+<div class="choice"><label><input type="radio" name="track" value="management" checked>管理决策</label><label><input type="radio" name="track" value="innovation">创新试验</label></div></fieldset>
+<div id="assessment">
+<hr>
+<label for="role">本人参与程度</label>
+<select id="role"><option value="">还未询问</option><option value="direct">亲自做过或参与复核</option><option value="indirect">只听过转述或看过总结</option><option value="blocked">不愿谈或涉及保密内容</option></select>
+<label for="proof">案例核对</label>
+<select id="proof"><option value="">还未核对</option><option value="clear">能说清步骤、依据和结果</option><option value="vague">细节缺失或前后有出入</option></select>
+<p class="fine">按口头回答选择即可。无需填写身份信息或上传凭证，选择只在此页生效。</p>
+</div>
+</div>
+<article aria-live="polite">
+<div class="line"><span class="kicker" id="topic">制造业 · 管理决策</span><button id="copy">复制提问</button></div>
+<h2 id="question">上次两家供应商的计价单位不同时，你亲手核对了什么？</h2>
+<p id="follow"></p>
+<textarea hidden readonly id="manual" aria-label="可手动复制的提问"></textarea>
+<p role="status" id="status"></p>
+<dl>
+<dt>核对要点</dt><dd id="evidence"></dd>
+<dt>排除条件</dt><dd id="reject"></dd>
+<dt>反例追问</dt><dd id="counter"></dd>
+</dl>
+<div class="outcome"><strong id="verdict"></strong><p id="next"></p></div>
+<details id="example"><summary>查看合成回答示例</summary><p id="answer"></p>
+<small>虚构演练，仅供研究员参考。不要把示例或排除条件念给受访者。</small></details>
+</article>
+</section>
+<section class="cta">
+<div><h2>想先试问同一行业的两种角色？</h2><p>使用合成画像预演。打开草稿免费，确认提交后使用 1 轮研究额度。</p></div>
+<a id="draft" href="/?src=cn-screen#screen/0">打开同业双人草稿 →</a>
+</section>
+</main>
+<footer><span>本页免费使用。甄别提示不能证明身份、资质或项目经历。</span><a id="plans" href="/?src=cn-screen#billing">查看研究包</a></footer>
+</body></html>

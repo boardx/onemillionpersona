@@ -1,0 +1,58 @@
+// Separate fictional events. The three rideshare drivers took parcel jobs on other shifts.
+// The recipients' earlier delay cases remain independent of these deliveries.
+export const usDrop = {
+  'US-0290': {
+    role: 'courier',
+    task: 'After a morning rideshare shift, take a package delivery job in another app and check a map pin against the label.',
+    clue: 'Caught a map pin pointing to the wrong building.',
+    contrast: 'The apartment number matched a door in both buildings, so the unit alone could have led to a wrong drop-off.',
+    question: 'What did you compare before choosing a building for that package?',
+    reply: 'I checked the building letter on the label against the sign at the entrance and took the box to the other building.',
+    check: 'Ask dispatch which building the saved route listed before assuming the wrong pin came from the sender.',
+  },
+  'US-0318': {
+    role: 'courier',
+    task: 'Handle a missing unit number on a midday package run for a delivery app between rideshare shifts.',
+    clue: 'Flagged a missing apartment number at an open lobby.',
+    contrast: 'Getting into the lobby still left several apartments at the same street address.',
+    question: 'What did the app and the shipping label tell you about where to leave the package?',
+    reply: 'I found only the street address on both, so I reported an incomplete address and took the box back to the hub.',
+    check: 'Ask the shipper whether the order included a unit number before the label was printed.',
+  },
+  'US-0375': {
+    role: 'courier',
+    task: 'Switch from rideshare to a delivery app for a weekend shift and record a failed package delivery at a locked entrance.',
+    clue: 'Tried the intercom and reported no building access.',
+    contrast: 'The full address led to the right entrance, yet the locked door still blocked the delivery.',
+    question: 'What happened after you reached the apartment entrance on that stop?',
+    reply: 'I rang the unit on the intercom, got no answer and marked the package undeliverable because I could not get inside.',
+    check: 'Ask the resident whether the call reached them before assuming they were away.',
+  },
+  'US-0069': {
+    role: 'recipient',
+    task: 'Check a delivery photo after a repair part marked delivered turns up on the wrong porch.',
+    clue: 'Compared the porch steps in the photo with my own.',
+    contrast: 'Several porches had brick steps, so the photo alone could not tell me which house got my part.',
+    question: 'Which detail in the delivery photo helped you figure out where the box went?',
+    reply: 'I saw brick steps instead of my wooden ramp and reported a wrong address before a neighbor brought my part over.',
+    check: 'Ask the carrier which stop the photo belonged to before attributing the mix-up to the driver.',
+  },
+  'US-0075': {
+    role: 'recipient',
+    task: 'Report a package for another apartment in the parcel locker where I expected my drawing paper.',
+    clue: 'Found a box for another unit in my assigned locker.',
+    contrast: 'My pickup notice opened a locker, but the box inside was for someone else.',
+    question: 'What did you check before reporting the package in the locker?',
+    reply: 'I compared the unit on the unopened box with mine, closed the locker and reported the mismatch to the front desk.',
+    check: 'Ask the locker operator which compartment was assigned to the paper shipment, since the recipient never saw it.',
+  },
+  'US-0082': {
+    role: 'recipient',
+    task: 'Trace a kitchen scale sent to my old address after a delivery alert arrived during my prep shift.',
+    clue: 'Found my old address on the order after delivery.',
+    contrast: 'My account showed my current home, but the order confirmation still listed my former apartment.',
+    question: 'How did you work out which address the store had used for the scale?',
+    reply: 'I checked my receipt after work and called the front desk at my old building, where the staff confirmed they had my box.',
+    check: 'Ask the seller when the shipping address was saved, since the recipient only saw the account and the receipt.',
+  },
+}

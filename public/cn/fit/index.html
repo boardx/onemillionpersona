@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>牛仔裤试穿，怎么问？免费服装门店访谈提纲与练习 · 万象 Persona</title>
+  <meta name="description" content="从牛仔裤合身、门店缺码和退换顾虑三个场景，分别练习向顾客和导购追问。对照六段独立的合成经历，免费下载不含示例回答的真人访谈提纲。">
+  <link rel="canonical" href="https://viewx.us/cn/fit/">
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="./fit.css">
+  <script type="module" src="./fit.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/?src=cn-library#library"><img src="/mark.svg" width="33" height="33" alt="">万象 Persona</a>
+    <a id="library" href="/?src=cn-library#library">浏览画像库 <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <div class="intro">
+      <div>
+        <p class="kicker">服装门店　 /　 免费访谈练习</p>
+        <h1>牛仔裤试穿，怎么问？</h1>
+        <p class="lead">每组是两段独立的<strong>合成经历</strong>。选顾客或导购，练习一次追问。</p>
+      </div>
+      <svg class="denim" viewBox="0 0 250 135" aria-hidden="true" fill="none" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M38 116H233M74 9v113M198 9v113" stroke="#99b7a8" stroke-dasharray="2 5"/>
+        <g transform="rotate(-7 134 66)" stroke="#175a4c" stroke-width="1.7">
+          <path d="M81 23q53 6 106 0l10 85h-55l-8-17-7 17H71Z" fill="#d8ebe5"/>
+          <path d="M81 23q53 6 106 0l2 15q-55 6-110 0Z" fill="#9ecdbf"/>
+          <path d="M81 39l-7 65h51m62-65 7 65h-50M108 41q-5 20-30 22m81-22q5 20 30 22M139 42v22q0 7-6 9" stroke="#63988a" stroke-width="1.3" stroke-dasharray="3 3"/>
+          <path d="M107 40q-6 18-30 19m84-19q6 18 30 19M133 42v49m10-49v20q0 11-10 14"/>
+          <path d="M96 24v19h6V25Zm76 0v19h-6V25Z" fill="#fff"/>
+          <circle cx="134" cy="34" r="3.5" fill="#fdf6cd"/>
+        </g>
+        <g stroke="#175a4c" stroke-width="1.7">
+          <path d="M38 78q32 15 87 11t93-24l5 13Q187 99 124 104T34 92" fill="#c1ec93"/>
+          <path d="m60 85-2 7m10-5-1 4m10-3-1 7m10-6v4m10-4v7m10-7v4m10-4v7m10-7 1 3m9-4 1 7m9-8 1 4m9-6 1 7m9-9 1 4m9-6 2 7m8-10 1 4m8-8 3 7m6-11 2 4m6-8 3 7" stroke-width="1.3"/>
+          <ellipse cx="36" cy="85" rx="21" ry="9" transform="rotate(18 36 85)" fill="#eff9dd"/>
+          <path d="M16 79q-3 9 17 15t23-3l-4 12q-3 8-22 2T12 91Z" fill="#b1db86"/>
+          <ellipse cx="36" cy="85" rx="10" ry="3" transform="rotate(18 36 85)" fill="#6da481"/>
+        </g>
+      </svg>
+    </div>
+
+    <noscript>启用 JavaScript 后可以切换场景和下载提纲。也可以先问顾客“上次试牛仔裤，你怎么判断合不合身？”再问导购“上次顾客想换码，你做了什么？”</noscript>
+    <div id="loading" hidden>
+      <p role="status" id="message"></p>
+      <button id="retry" hidden>重新加载</button>
+    </div>
+
+    <div id="tool" hidden>
+      <div class="tools">
+        <div class="scenes" role="group" aria-label="选择访谈场景">
+          <button data-scene="fit">试穿合身</button>
+          <button data-scene="stock">核对库存</button>
+          <button data-scene="return">退换顾虑</button>
+        </div>
+        <button id="download">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
+          下载本组提纲 <span>TXT</span>
+        </button>
+      </div>
+      <p id="status" role="status"></p>
+      <div class="pair" role="group" aria-label="选择要追问的人">
+        <button data-role="buyer">
+          <span class="identity">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 8h14l2 13H3ZM8 10V7a4 4 0 1 1 8 0v3"/></svg>
+            <strong>试衣顾客</strong><span class="name"></span><span class="selection"></span>
+          </span>
+          <span class="moment"></span>
+        </button>
+        <button data-role="staff">
+          <span class="identity">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="15" rx="2"/><path d="M9 3h6v5H9zM7 17a3 3 0 0 1 6 0m2-4h3m-3 3h2"/><circle cx="10" cy="12" r="1.6"/></svg>
+            <strong>门店导购</strong><span class="name"></span><span class="selection"></span>
+          </span>
+          <span class="moment"></span>
+        </button>
+      </div>
+      <section class="exercise" aria-labelledby="turn">
+        <div class="practice">
+          <div aria-live="polite" aria-atomic="true">
+            <h2 id="turn"></h2>
+            <p id="question"></p>
+          </div>
+          <button id="reveal" aria-expanded="false" aria-controls="reply">查看合成回答</button>
+        </div>
+        <div id="reply" hidden>
+          <div>
+            <h3>合成回答</h3>
+            <blockquote id="answer"></blockquote>
+          </div>
+          <div>
+            <h3>向真人核实</h3>
+            <p id="verify"></p>
+          </div>
+        </div>
+      </section>
+      <section class="outline" aria-labelledby="guide">
+        <h2 id="guide"></h2>
+        <p>先征得同意，允许跳题。听到相关经历后再追问，避免把示例读给对方。</p>
+        <div class="steps">
+          <div><h3>01　先确认经历</h3><p id="ask"></p></div>
+          <div><h3>02　再还原过程</h3><p id="probe"></p></div>
+        </div>
+        <details id="screen">
+          <summary>主持人怎么判断经历是否相符？</summary>
+          <p id="pass"></p>
+          <p id="redirect"></p>
+        </details>
+      </section>
+      <p class="note">TXT 在本机生成，包含本组两人的问题和笔记空栏，省去示例回答。练习免费，不扣研究轮次，不上传选择。</p>
+    </div>
+  </main>
+  <footer>
+    <a id="practice" href="/cn/probes/">练习不诱导的追问 →</a>
+    <a id="billing" href="/?src=cn-library#billing">研究包 US$19 / 20 轮 · 一次性购买 ↗</a>
+  </footer>
+</body>
+</html>

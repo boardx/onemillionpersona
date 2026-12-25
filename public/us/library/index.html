@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>US persona search and comparison | Wanxiang Persona</title>
+  <meta name="description" content="Practice choosing who to interview about store pickup and package delivery. Scan fictional US profiles by action, compare roles and download interview questions.">
+  <link rel="canonical" href="https://viewx.us/us/library/">
+  <link rel="icon" href="/mark.svg">
+  <meta name="theme-color" content="#106c59">
+  <link rel="stylesheet" href="/us/experts/experts.css">
+  <link rel="stylesheet" href="/us/library/library.css">
+  <link rel="stylesheet" href="/long-query.css">
+  <script type="module" src="/us/library/library.js"></script>
+</head>
+<body>
+  <header><div class="wrap">
+    <a class="brand" href="/us/"><img src="/mark.svg" width="34" height="34" alt="">Wanxiang Persona</a>
+    <nav aria-label="Tools">
+      <a href="/us/experts/">Expert simulation</a>
+      <a href="/us/">Pricing guide</a>
+      <a href="/?src=cn-library#library" lang="zh-CN">万象 · 中文画像库 ↗</a>
+    </nav>
+  </div></header>
+  <main class="wrap">
+    <section class="intro" id="browse">
+      <p class="eyebrow">US library &nbsp; / &nbsp; Fictional profiles</p>
+      <h1>What would <em>change your mind?</em></h1>
+      <p id="preview-decision" aria-live="polite">Choose a role to explore a product decision before rollout.</p>
+      <div class="preview-invite">
+        <button type="button" id="preview-panel" aria-controls="preview-content" aria-expanded="false" aria-describedby="preview-decision preview-scope" disabled>
+          <span id="preview-faces" aria-hidden="true"></span>
+          <span id="preview-action">Preview two cases for free</span>
+          <span aria-hidden="true">↓</span>
+        </button>
+        <small id="preview-scope">In your browser · 0 rounds · No report saved</small>
+      </div>
+      <form id="find" role="search">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input id="q" type="search" aria-label="Search US profiles" placeholder="Search by task or role" maxlength="480" autocomplete="off" enterkeyhint="search">
+        <button type="submit" id="search">Search</button>
+      </form>
+      <div id="topics" role="group" aria-label="Load a scenario and its comparison pair"></div>
+      <small>Choose a role for a new pair. Search keeps your picks.</small>
+      <nav class="scan-links" aria-label="Explore fictional profiles">
+        <button type="button" id="quick-entry" aria-controls="profiles">Quick scan ↓</button>
+        <a href="#directory">Browse profiles ↓</a>
+        <a href="#role-practice">Who should I interview?</a>
+        <a href="/us/drop/" id="open-drop">Practice delivery interviews ↗</a>
+      </nav>
+      <noscript>Please enable JavaScript to search and compare profiles.</noscript>
+      <p id="error" role="alert" hidden></p>
+    </section>
+    <section id="results" tabindex="-1" hidden>
+      <div class="row">
+        <h2>Simulated answers</h2>
+        <button type="button" id="download-results">Download results · TXT</button>
+      </div>
+      <p id="asked"></p>
+      <small>These prewritten responses illustrate fictional cases. Editing the question leaves each case unchanged. Check each assumption with a real participant.</small>
+      <div id="answers"></div>
+      <nav aria-label="Continue"><a href="#comparison">Edit your panel ↓</a><a href="#directory">Browse matches ↓</a></nav>
+    </section>
+    <section id="comparison" tabindex="-1" aria-labelledby="panel-title">
+      <div class="row panel-title">
+        <h2 id="panel-title">Compare profiles <span id="picked">0 / 4</span></h2>
+        <div class="row">
+          <button type="button" class="plain" id="pair" disabled>Reset pair</button>
+          <button type="button" class="plain" id="clear" disabled>Clear</button>
+        </div>
+      </div>
+      <div class="sides" id="sides" hidden>
+        <strong id="scenario-label"></strong>
+        <div>
+          <button type="button" id="switch-side">Switch roles</button>
+          <button type="button" id="compare-sides" aria-pressed="false">Compare both sides</button>
+        </div>
+      </div>
+      <small id="case-boundary" hidden>These are separate fictional cases. Ask each side about the same event in real interviews to check where their accounts differ.</small>
+      <section id="preview-content" hidden aria-labelledby="preview-title" tabindex="-1">
+        <div class="row">
+          <h2 id="preview-title">Free preview</h2>
+          <button type="button" id="close-preview" class="plain">Close ×</button>
+        </div>
+        <small>First two profiles · Separate fictional cases · In your browser · 0 rounds · No report saved</small>
+        <p id="preview-question"></p>
+        <details class="screener" id="screen-candidates" hidden>
+          <summary>Screen candidates</summary>
+          <p id="screen-guide"></p>
+          <div id="screen-cases"></div>
+          <div class="row">
+            <small>Keep names, order details and private records out of your notes.</small>
+            <button type="button" id="download-screen" disabled>Download interview guide · Free TXT</button>
+          </div>
+        </details>
+        <div id="preview-focus" role="group" aria-label="Choose what to compare first">
+          <button type="button" data-lens="decision" aria-pressed="false" hidden>Decision &amp; counterexample</button>
+          <button type="button" data-lens="moment" aria-pressed="true">Recent event</button>
+          <button type="button" data-lens="alternative" aria-pressed="false">Alternative</button>
+          <button type="button" data-lens="check" aria-pressed="false">How to verify</button>
+          <button type="button" data-lens="probe" aria-pressed="false">Try a follow-up</button>
+        </div>
+        <div id="preview-cases" aria-live="polite"></div>
+        <small>Editing the question changes your guide. These examples stay the same for each profile.</small>
+        <nav aria-label="Change preview">
+          <a href="#topics">Change roles ↑</a>
+          <a href="#selection">Edit panel ↓</a>
+          <a href="#question">Edit question ↓</a>
+          <a href="#scope">What a report adds ↓</a>
+          <a href="/us/probes/">Check your wording ↗</a>
+        </nav>
+      </section>
+      <div class="panel-layout">
+        <div>
+          <div id="selection" aria-live="polite"><p>Loading case notes…</p></div>
+          <a class="jump" href="#directory">Browse profiles and find similar cases ↓</a>
+        </div>
+        <aside id="review">
+          <label for="question">Ask the panel</label>
+          <textarea id="question" rows="4" maxlength="460" placeholder="What would you like to test?" aria-describedby="privacy" disabled></textarea>
+          <small id="privacy">Leave out private details. Downloads omit profile names and include your question.</small>
+          <a id="preview-back" href="#preview-content" hidden>View updated preview ↑</a>
+          <button type="button" id="download" disabled>Download questions · Free TXT</button>
+          <small id="scope">One round saves a report with prewritten answers from all 2–4 profiles, follow-up questions and counterexamples. Download the results as TXT. Editing your question leaves the answers unchanged.</small>
+          <button type="button" id="try" aria-describedby="scope" disabled>Simulate panel · 1 round →</button>
+          <small>Clicking saves your question and report in your workspace. You get 8 free rounds a month. <a href="#limits">How rounds work</a></small>
+          <p id="notice" role="status" hidden></p>
+        </aside>
+      </div>
+    </section>
+    <section id="directory" tabindex="-1" aria-labelledby="matches">
+      <div class="row">
+        <h2 id="matches">English profiles</h2>
+        <div class="row"><span id="count" role="status">Loading…</span><button class="plain" type="button" id="all">Show all</button></div>
+      </div>
+      <div id="view-controls" role="group" aria-label="Profile view">
+        <button type="button" data-view="full" aria-pressed="true" aria-controls="profiles">Full profiles</button>
+        <button type="button" data-view="quick" aria-pressed="false" aria-controls="profiles">Quick scan</button>
+      </div>
+      <p id="lab-guide" hidden>Free, stand-alone delivery exercises. Your panel stays unchanged. New simulations use the original cases.</p>
+      <p id="case-guide">Each profile describes a separate fictional event. Choose someone who took the step you want to understand.</p>
+      <p id="scan-guide" hidden>Separate fictional cases. Count only the steps each person took.</p>
+      <small id="pickup-guide" hidden>Need shoppers who collected their own orders? Exclude buyers who sent a friend instead.</small>
+      <small id="dispatch-guide" hidden>Delivery cases cover dispatchers and recipients. Ask the driver about placing a package at the door.</small>
+      <small id="scan-fallback" role="status" hidden>Some matches need the full case. Their details stay visible in Quick scan.</small>
+      <p id="hint" role="status">Select two to four profiles for comparison.</p>
+      <div id="profiles" data-view="full"></div>
+      <a href="#comparison" class="return" id="return">View panel ↑</a>
+    </section>
+    <section id="role-practice" aria-labelledby="practice-title" tabindex="-1">
+      <p class="eyebrow">Free interview practice · Fictional cases</p>
+      <h2 id="practice-title">Who should I interview?</h2>
+      <p>Pick the person who did the step. Check your choice, then try the question in a real interview.</p>
+      <div class="practice-pair">
+        <article>
+          <h3>Store pickup · A friend went instead</h3>
+          <p>The buyer forwarded a pickup email. A friend opened it at the counter and showed the barcode. Who can describe finding the code on their phone at the store?</p>
+          <details>
+            <summary>Check the pickup answer</summary>
+            <p><strong>The friend.</strong> Ask “What did you open first when you reached the counter?” The buyer can describe forwarding the email. The clerk can explain what the scanner displayed.</p>
+            <p>If you need someone who picked up their own order, this pair doesn’t qualify. Check who actually made the trip.</p>
+            <a href="/us/pickup/">Build a free pickup interview guide ↗</a>
+          </details>
+          <button type="button" data-scan-cases="pickup" disabled>Scan store and shopper cases ↑</button>
+        </article>
+        <article>
+          <h3>Delivery · A photo of another porch</h3>
+          <p>A dispatcher updated the route. The recipient saw an unfamiliar porch in the delivery photo. Who can explain how the driver chose that doorstep?</p>
+          <details>
+            <summary>Check the delivery answer</summary>
+            <p><strong>The driver who left the package.</strong> Ask “What did you check before setting the box down?” The recipient can explain what looked unfamiliar. The dispatcher can trace the route change.</p>
+            <p>The library covers dispatch and receiving. For the doorstep decision, recruit a driver separately. Leave out addresses and photos.</p>
+          </details>
+          <button type="button" data-scan-cases="delivery" disabled>Scan dispatch and recipient cases ↑</button>
+        </article>
+      </div>
+      <small>Scanning keeps your panel and question. These exercises use zero rounds.</small>
+    </section>
+    <section id="limits">
+      <h2>Research rounds</h2>
+      <p>One question to two to four profiles uses one round. Free rounds reset on the first of each month at 00:00 UTC. Search, comparison and TXT downloads are free.</p>
+      <p>You can buy 20 extra rounds for US$19 once, with no automatic renewal. Free rounds are used first. Prepaid rounds carry over in your workspace.</p>
+      <p>Workspace and billing pages are in Chinese. Save your private recovery key before checkout or clearing cookies to keep access to reports and credits.</p>
+      <nav aria-label="Related tools"><a href="/us/video/">Video interview exercise ↗</a><a href="/us/probes/">Question checker ↗</a><a href="/us/pickup/">Store pickup field guide ↗</a><a href="/us/experts/">Expert simulation ↗</a><a href="/us/">US pricing guide ↗</a><a href="/?src=us-library#projects">Saved studies ↗</a><a href="/?src=us-library#billing">Billing details ↗</a></nav>
+    </section>
+  </main>
+</body>
+</html>

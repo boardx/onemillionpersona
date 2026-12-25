@@ -1,0 +1,120 @@
+:root {
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #163a32;
+  background: #f8faf7;
+  --green: #106b55;
+  --muted: #536e63;
+  --line: #d5e2db;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { width: min(1040px, 92%); margin: auto; padding-bottom: 40px }
+h1, h2, h3, p, blockquote { margin: 0 }
+button, a { font: inherit; font-weight: 600; cursor: pointer; color: var(--green); text-decoration: none }
+button { padding: 0; border: 0; background: transparent; border-radius: 10px; min-height: 44px }
+:focus-visible { outline: 3px solid #b47219; outline-offset: 3px }
+header, .intro, .more, .line, .save { display: flex; align-items: center; justify-content: space-between; gap: 16px }
+header { min-height: 70px; border-bottom: 1px solid var(--line); font-size: 14px }
+header a, .more a, #download, #reveal { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 8px }
+.brand { font-size: 19px; color: #143b31; letter-spacing: -.025em }
+.intro { padding: 29px 0 31px }
+.drawing { width: 24%; margin-right: 2%; max-width: 240px }
+.kicker { font-size: 14px; letter-spacing: .055em; color: var(--green); font-weight: 650 }
+h1 { font-size: clamp(30px, 4vw, 44px); line-height: 1.35; letter-spacing: -.04em; margin: 6px 0 }
+.lead, #task, .save span, .note { color: var(--muted) }
+.exercise { display: grid; grid-template-columns: minmax(305px, 35%) minmax(0, 1fr); gap: 22px; align-items: start }
+.switch { display: grid; grid-template-columns: 1fr 1fr; padding: 4px; background: #e5eee8; gap: 4px; border-radius: 13px }
+.switch button { color: #385c50; border-radius: 9px; font-size: 15px }
+.switch [aria-pressed=true] { background: #145b4c; color: white }
+#choices { display: grid; gap: 10px; margin-top: 14px }
+#choices button {
+  position: relative;
+  text-align: left;
+  padding: 13px 15px 13px 47px;
+  color: #1f433a;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: white;
+}
+#choices button::before {
+  content: "";
+  position: absolute;
+  left: 17px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid #8da69c;
+  border-radius: 50%;
+}
+#choices [aria-pressed=true] { background: #e6f3e9; border-color: var(--green); color: #115340 }
+#choices [aria-pressed=true]::before { background: var(--green); border-color: var(--green); box-shadow: inset 0 0 0 3px white }
+#choices strong { display: block; font-weight: 650 }
+#choices span { display: block; font-size: 14px; font-weight: 400; color: #526b61 }
+article {
+  padding: clamp(19px, 3vw, 34px);
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: white;
+  box-shadow: 0 5px 18px #144b4007;
+}
+h2 { font-size: 18px; line-height: 1.5; font-weight: 650 }
+#speaker { color: var(--green) }
+#case-id { color: var(--muted); font: 13px ui-monospace, monospace; white-space: nowrap }
+#task { margin-top: 6px; font-size: 15px }
+#question { margin: 21px 0; font-size: clamp(22px, 2.45vw, 27px); line-height: 1.55; font-weight: 600; letter-spacing: -.02em; text-wrap: pretty }
+#reveal { width: 100%; background: var(--green); color: white; padding: 11px 15px }
+#reveal[aria-expanded=true] { background: #e8f3ed; color: #105442 }
+.icon { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.9 }
+#reveal[aria-expanded=true] .icon { transform: rotate(180deg) }
+#answer { padding: 20px 0 4px }
+h3 { color: var(--green); font-weight: 650; font-size: 15px; margin-bottom: 4px }
+#reply { border-left: 3px solid #91c781; margin-top: 9px; padding-left: 14px; font-size: 17px }
+.exception { margin: 17px 0; background: #fff4e5; border-radius: 10px; padding: 11px 16px; color: #6d4624 }
+.exception h3 { color: #885118; margin: 0 }
+.save { margin-top: 20px; padding-top: 13px; border-top: 1px solid var(--line); flex-wrap: wrap; gap: 0 12px }
+#download { font-size: 15px }
+.save span, .note { font-size: 13px }
+.note { margin: 15px 0 23px }
+.more { background: #144b40; color: white; border-radius: 15px; padding: 23px 28px; gap: 30px }
+.more p { margin-top: 4px; color: #e0ede7; font-size: 14px }
+.more a { background: #c1ec93; border-radius: 9px; padding: 11px 18px; font-size: 15px; white-space: nowrap; color: #12372e }
+@media (hover: hover) {
+  .back:hover, #download:hover { text-decoration: underline; text-underline-offset: 4px }
+  #choices button:hover { border-color: var(--green) }
+  #reveal:hover, .more a:hover, .switch button:hover { filter: brightness(.95) }
+}
+@media (max-width: 780px) {
+  .exercise { grid-template-columns: minmax(0, 1fr); gap: 16px }
+  .intro { padding: 22px 0 }
+  .drawing { width: 22%; margin-right: 0 }
+  #choices { margin-top: 10px; gap: 7px }
+  #choices button { padding-block: 9px }
+  article { padding: 20px }
+  #question { margin: 15px 0 }
+  .more { padding: 19px 20px; gap: 14px }
+}
+@media (max-width: 560px) {
+  body { padding-bottom: 24px }
+  header { min-height: 58px; font-size: 13px; gap: 6px }
+  .brand { font-size: 16px; gap: 6px }
+  .brand img { width: 28px; height: 28px }
+  .drawing { display: none }
+  .intro { padding: 17px 0 }
+  .kicker { font-size: 12px }
+  h1 { margin: 4px 0; font-size: clamp(23px, 6.7vw, 31px) }
+  .lead, #task { font-size: 14px }
+  #choices button { line-height: 1.5; padding: 8px 10px 8px 38px; font-size: 15px }
+  #choices button::before { left: 11px }
+  #choices span { font-size: 13px }
+  .line { gap: 8px; flex-wrap: wrap }
+  h2 { font-size: 16px }
+  #case-id { font-size: 12px }
+  article { padding: 16px; border-radius: 14px }
+  #question { font-size: 20px; margin: 13px 0 }
+  #answer { font-size: 15px; padding-top: 16px }
+  #reply { font-size: 16px }
+  .save { flex-direction: column; align-items: flex-start; margin-top: 14px; padding-top: 5px }
+  .note { margin: 12px 0 18px }
+  .more { flex-direction: column; align-items: stretch; padding: 17px }
+}

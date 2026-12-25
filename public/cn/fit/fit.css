@@ -1,0 +1,109 @@
+:root {
+  --ink: #163a32;
+  --green: #0b6954;
+  --muted: #536b62;
+  --line: #d4e2da;
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--ink);
+  background: #f8faf7;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { margin: auto; width: min(92%, 1000px) }
+p, h1, h2, h3, blockquote { margin: 0 }
+button, a { font: inherit; color: var(--green); font-weight: 600; cursor: pointer }
+button { border: 1px solid transparent; padding: 0; background: transparent; border-radius: 9px; min-height: 44px }
+a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; text-decoration: none }
+a:hover, summary:hover { text-decoration: underline; text-underline-offset: 4px }
+:focus-visible { outline: 3px solid #b47117; outline-offset: 3px }
+.top, .intro, .tools, .identity, .practice, footer {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.top { border-bottom: 1px solid var(--line); min-height: 69px; font-size: 14px }
+.brand { font-size: 19px; gap: 8px; color: var(--ink); letter-spacing: -.02em }
+.intro { padding: 23px 0 24px }
+.kicker, h3 { font-size: 14px; font-weight: 600; color: var(--green) }
+.kicker { font-size: 13px; letter-spacing: .08em }
+h1 { font-size: clamp(30px, 4vw, 42px); line-height: 1.3; letter-spacing: -.04em; margin: 5px 0 8px }
+.lead, .outline > p { font-size: 15px; color: var(--muted) }
+.lead strong { color: var(--green); font-weight: 600 }
+.denim { width: 24%; flex-shrink: 0; margin-right: 2% }
+.icon { width: 19px; height: 19px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round }
+#loading { display: flex; align-items: center; gap: 12px; min-height: 130px }
+#retry { padding-inline: 14px; border-color: var(--line); flex-shrink: 0 }
+.scenes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; border-radius: 12px; background: #e5eee8 }
+.scenes button { padding-inline: 22px; font-size: 15px; color: #3b6054; border-radius: 8px }
+.scenes button:hover { background: #f7fbf9 }
+.scenes [aria-pressed=true], .scenes [aria-pressed=true]:hover { color: white; background: #105b4c; box-shadow: 0 2px 4px #1042331c }
+#download { display: inline-flex; justify-content: center; align-items: center; gap: 8px; padding-inline: 16px; background: #e4f4dd; color: #144d3c; border-color: #c7dfbf; font-size: 14px }
+#download span { font: 600 12px/1.5 ui-monospace, monospace }
+#download:hover { background: #d6edcc }
+#status:not(:empty) { font-size: 14px; color: var(--green); margin-top: 10px }
+.pair, #reply, .steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px }
+.pair { margin: 17px 0 14px }
+.pair button { display: flex; flex-direction: column; align-items: stretch; text-align: left; padding: 21px 24px 24px; color: var(--ink); border-color: var(--line); background: white; border-radius: 15px; font-weight: 400 }
+.pair button:hover { border-color: #70a593 }
+.pair [aria-pressed=true] { border-color: var(--green); box-shadow: inset 0 0 0 1px var(--green); background: #f5fcf6 }
+.identity { justify-content: flex-start; gap: 10px }
+.identity .icon { color: var(--green); background: #e0f1e7; border-radius: 9px; width: 34px; height: 34px; padding: 6px }
+[data-role=staff] .icon { color: #8a5115; background: #f8edd8 }
+.identity strong { font-size: 17px }
+.name { color: var(--muted); font-size: 14px }
+.selection { color: var(--green); margin-left: auto; font-size: 13px; font-weight: 600 }
+[aria-pressed=true] .selection::before { content: '✓ '; font-size: 14px }
+.moment { margin-top: 14px; font-size: clamp(17px, 1.7vw, 20px); font-weight: 500; line-height: 1.65; text-wrap: pretty }
+.exercise { border-radius: 15px; overflow: hidden }
+.practice { background: #144b40; color: white; padding: 22px 26px }
+#turn { color: #c1ec93; font-size: 14px; font-weight: 600 }
+#question { margin-top: 6px; font-size: clamp(18px, 2vw, 23px); font-weight: 550; line-height: 1.55; text-wrap: pretty }
+#reveal { padding: 9px 17px; background: #c1ec93; color: #12372e; font-size: 15px; flex-shrink: 0 }
+#reveal:hover { background: #d0f6a8 }
+#reveal:focus-visible { outline-color: white }
+#reply { padding: 19px 26px 22px; gap: 30px; background: #e5f1e8; font-size: 16px }
+#reply h3, .steps h3 { margin-bottom: 4px }
+.outline { padding: 23px 26px 8px; background: white; margin-top: 18px; border: 1px solid var(--line); border-radius: 15px }
+.outline h2 { font-size: 20px; margin-bottom: 3px }
+.steps { margin: 17px 0 19px; gap: 30px }
+.steps p { font-size: 17px; text-wrap: pretty }
+details { border-top: 1px solid var(--line); font-size: 15px; padding-top: 4px }
+details[open] { padding-bottom: 12px }
+details p { margin-bottom: 4px }
+summary { min-height: 44px; padding-block: 10px; color: var(--green); cursor: pointer; font-weight: 600 }
+.note { color: var(--muted); font-size: 13px; margin-top: 13px }
+footer { flex-wrap: wrap; margin: 22px 0; border-top: 1px solid var(--line); padding: 9px 0; font-size: 14px }
+
+@media (max-width: 790px) {
+  .pair button, .practice, #reply { padding: 17px 18px }
+  .outline { padding: 17px 18px 5px }
+  .scenes button { padding-inline: 12px }
+  .identity { gap: 7px }
+  .denim { margin: 0 }
+}
+@media (max-width: 655px) {
+  .top { min-height: 59px; gap: 6px; font-size: 13px }
+  .brand { font-size: 16px; gap: 5px }
+  .brand img { width: 28px; height: 28px }
+  .intro { padding: 19px 0 17px }
+  .denim { display: none }
+  .lead, .outline > p { font-size: 14px }
+  h1 { font-size: clamp(26px, 7.9vw, 34px) }
+  .tools { flex-direction: column; align-items: stretch; gap: 9px }
+  .scenes button { padding-inline: 0; font-size: 14px }
+  .pair, #reply, .steps { grid-template-columns: minmax(0, 1fr) }
+  .pair { gap: 9px; margin: 13px 0 }
+  .pair button { padding: 13px 15px 15px }
+  .identity strong { font-size: 16px }
+  .identity .icon { width: 28px; height: 28px; padding: 5px }
+  .moment { margin-top: 8px; font-size: 16px }
+  .practice { display: block }
+  #reveal { margin-top: 12px; width: 100% }
+  #reply, .steps { gap: 15px }
+  .outline { margin-top: 13px }
+  .steps p { font-size: 16px }
+  footer { gap: 0 14px; margin-top: 16px; font-size: 13px }
+}
+@media (max-width: 359px) {
+  .pair button, .practice, #reply, .outline { padding-inline: 13px }
+  .identity strong, summary { font-size: 14px }
+  .name { font-size: 13px }
+}

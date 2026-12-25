@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>产品定价访谈提纲生成器 · 免费订阅定价调研模板 | 万象 Persona</title>
+  <meta name="description" content="输入产品名称和人民币月费，免费生成一份 15 分钟的真人定价访谈提纲。含 6 个问题、替代方案追问、续费反例和记录栏。支持本地复制和下载，不需要注册。">
+  <meta name="theme-color" content="#116b59">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="万象 Persona">
+  <meta property="og:title" content="产品定价访谈提纲生成器 · 万象 Persona">
+  <meta property="og:description" content="想知道用户为什么会付费？用 6 个问题，回顾真实开销、比较方案、寻找续费反例。免费复制或下载。">
+  <meta property="og:url" content="https://viewx.us/cn/pricing/">
+  <link rel="canonical" href="https://viewx.us/cn/pricing/">
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/cn/pricing/pricing.css">
+  <script type="module" src="/cn/pricing/pricing.js"></script>
+</head>
+<body>
+  <a class="skip" href="#guide">跳至访谈提纲</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/"><img src="/mark.svg" alt="" width="35" height="35">万象 <span>Persona</span></a>
+      <nav aria-label="研究工具导航">
+        <a href="/examples/price/">访谈示例</a>
+        <a href="/?src=cn-price#billing">套餐与额度</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" itemscope itemtype="https://schema.org/WebApplication">
+    <meta itemprop="applicationCategory" content="BusinessApplication">
+    <meta itemprop="operatingSystem" content="Web">
+    <meta itemprop="isAccessibleForFree" content="true">
+    <div class="workspace">
+      <section class="editor" aria-labelledby="title">
+        <p class="kicker">免费用户研究工具</p>
+        <h1 id="title" itemprop="name">产品定价<span>访谈提纲生成器</span></h1>
+        <p class="lead" itemprop="description">填入产品和月费，生成一份可以直接照着问的真人访谈提纲。先聊最近一次选择，再谈报价。</p>
+        <noscript><p>下方示例可直接选中复制。启用 JavaScript 后可更换产品、修改价格和下载提纲。</p></noscript>
+
+        <div class="controls" hidden>
+          <div class="fields">
+            <label>产品名称
+              <input id="product" type="text" value="AI 会议助手" maxlength="40" autocomplete="off" spellcheck="false" placeholder="例如 AI 会议助手" aria-describedby="privacy problem" required>
+            </label>
+            <label>每月价格
+              <span class="money"><span aria-hidden="true">¥</span>
+                <input id="price" type="text" inputmode="decimal" autocomplete="off" value="39" placeholder="39" aria-label="每月价格（人民币元）" aria-describedby="problem" required>
+                <span aria-hidden="true">元</span>
+              </span>
+            </label>
+          </div>
+          <p class="problem" id="problem" role="alert" hidden></p>
+          <div class="examples" role="group" aria-label="选用其他订阅产品示例">
+            <span>试试示例</span>
+            <button type="button" data-product="AI 会议助手" data-price="39" aria-pressed="true">会议助手</button>
+            <button type="button" data-product="英语口语陪练" data-price="59" aria-pressed="false">口语陪练</button>
+            <button type="button" data-product="设计素材会员" data-price="29" aria-pressed="false">素材会员</button>
+          </div>
+          <p class="privacy" id="privacy">
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>
+            本页在浏览器内生成，不消耗 AI 额度。请勿填写个人信息。
+          </p>
+          <a class="to-guide" href="#guide">查看提纲并复制或下载 <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="rehearse">
+          <h2>真人访谈前，先演练一轮</h2>
+          <p id="panel-description" aria-live="polite">用四个合成画像对照个人付费、部门审批、偶尔使用和经营者采购。</p>
+          <a id="try" class="primary" href="/?src=cn-price#try/price">
+            <span class="faces" aria-hidden="true">
+              <img src="/assets/person-1.webp" width="32" height="32" alt="">
+              <img src="/assets/person-2.webp" width="32" height="32" alt="">
+              <img src="/assets/person-3.webp" width="32" height="32" alt="">
+              <img src="/assets/person-4.webp" width="32" height="32" alt="">
+            </span>
+            用 4 个画像试访
+            <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+          </a>
+          <a class="screener" href="/cn/speaking/">找真人访谈？生成口语陪练招募筛选表 ↗</a>
+          <small>试访会把产品名和月费带入工作台，模拟回答仅供提出假设。<a href="/?src=cn-price#billing">查看额度</a></small>
+        </div>
+      </section>
+
+      <article id="guide" class="paper" aria-labelledby="guide-title" tabindex="-1">
+        <div class="toolbar">
+          <span class="state" id="state">示例提纲</span>
+          <div class="tools" hidden>
+            <button type="button" id="copy">
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg>复制提纲
+            </button>
+            <button type="button" id="download">
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>下载 TXT
+            </button>
+          </div>
+        </div>
+        <p id="notice" role="status"></p>
+        <textarea id="manual" aria-label="选择并复制完整提纲" rows="5" readonly hidden></textarea>
+        <p id="waiting" hidden>请先检查产品名称和价格，填写正确后提纲会自动更新。</p>
+        <div id="sheet">
+          <h2 id="guide-title"><span data-slot="product">AI 会议助手</span> · 定价访谈</h2>
+          <p class="metadata">一对一访谈　/　约 15 分钟　/　6 个问题</p>
+          <p class="intro"><b>开场</b> 今天想了解你平时的选择和开销。你可以跳过任何问题或随时结束。可以做些匿名笔记吗？</p>
+
+          <section>
+            <h3>先还原最近一次经历 <span>5 分钟</span></h3>
+            <ol>
+              <li data-slot="first">最近一次需要整理会议纪要是什么时候？能带我回顾一下从散会到发出纪要的过程吗？</li>
+              <li>那次用了哪些工具或服务？各花了多少钱和时间？如果没付费，是什么让你选了这个办法？</li>
+            </ol>
+          </section>
+          <section>
+            <h3>了解取舍，再展示报价 <span>6 分钟</span></h3>
+            <ol start="3">
+              <li data-slot="third">上一次核对或修改纪要时，哪个细节最费心？当时你是怎么处理的？</li>
+              <li>如果「<span data-slot="product">AI 会议助手</span>」每月收 <strong data-slot="price">39</strong> 元，把它和刚才的做法放在一起，你会怎么选？决定这件事的是谁？</li>
+            </ol>
+          </section>
+          <section>
+            <h3>验证续费理由，寻找反例 <span>4 分钟</span></h3>
+            <ol start="5">
+              <li>按这个月费，连续三个月共 <strong data-slot="total">117</strong> 元。回看过去三个月，有哪些时候你会用它？哪些时候用不上？</li>
+              <li>刚才的选择在什么情况下会改变？请回想一次你真的改变主意的经历，当时发生了什么？</li>
+            </ol>
+          </section>
+
+          <aside>
+            <h3>值得追问的反例</h3>
+            <p data-slot="counter">如果每周都开会的人仍不订阅，问问他上次怎样核对记录、谁能查看录音。会议多未必意味着可以录音。</p>
+          </aside>
+          <p class="record"><b>记录栏</b> 现有方案 ____　实际开销 ____　付款人角色 ____　放弃原因 ____　待验证假设 ____</p>
+          <p class="footnote">这是供访谈者使用的提纲。先问真实经历，第 4 题再展示价格。口头选择需要用实际购买行为验证。</p>
+        </div>
+      </article>
+    </div>
+
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">怎样做付费意愿访谈？</h2>
+      <div>
+        <details open>
+          <summary>什么时候告诉受访者月费？</summary>
+          <p>先请对方讲上次如何解决问题，问清实际开销和付款人。再用同一份产品演示介绍功能、使用限制和取消规则，第 4 题才报价格。保留“继续用原来的办法”这个选项。</p>
+        </details>
+        <details>
+          <summary>对方说“太贵了”，下一句问什么？</summary>
+          <p>可以问“你刚才拿它和什么做比较？”再请对方讲一次放弃付费的经历。把使用频率、可替代的工具、报销限制和服务质量分开记录，便于判断下一步该验证什么。</p>
+        </details>
+        <details>
+          <summary>怎样判断该降价，还是改成单次购买？</summary>
+          <p>先问上一次任务用了几次、最后谁付的钱。比如学生只在投简历前导出一次作品集，即使愿意为这次导出付钱，也未必需要整月会员。先<a href="/?src=cn-price#demo/student">对照两位合成学生的决策线索</a>，再找真实用户验证频次和支付记录。无需索取账单。</p>
+        </details>
+        <details>
+          <summary>四个画像的试访能帮我确定售价吗？</summary>
+          <p>试访适合检查问题有没有遗漏。四个画像都是虚构角色，回答不能推算市场需求或成交率。可以先看<a href="/examples/price/">会议助手定价研究示例</a>，再邀请真实用户做访谈，用实际选择检验假设。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>万象 Persona · 用户研究工具</span>
+    <a href="/">返回研究工作台 <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>

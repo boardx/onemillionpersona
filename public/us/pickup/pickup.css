@@ -1,0 +1,113 @@
+*{box-sizing:border-box}
+:root{
+  --jade:#106c59;
+  --ink:#14362f;
+  --body:#38534c;
+  --muted:#516b62;
+  --line:#d4e1da;
+  --mint:#e9f5ee;
+  color:var(--ink);
+  background:#f7faf7;
+  font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+body,h1,h2,h3,p,ol,fieldset,legend{margin:0;padding:0}
+.wrap{width:min(1100px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap,.brand,.intro,.guide-top,.preview,footer{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header .wrap{min-height:70px}
+a{color:var(--jade);text-decoration:none;font-size:14px;font-weight:650}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+.brand{color:var(--ink);font-size:19px;letter-spacing:-.6px;gap:10px}
+.intro{padding:39px 0 32px;gap:12px}
+.intro p:last-child{font-size:17px;color:var(--body);max-width:71ch}
+.art{width:18%;flex-shrink:0}
+.eyebrow,h3{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;font-weight:700;color:var(--jade)}
+.eyebrow::before{content:"";display:inline-block;vertical-align:middle;width:22px;height:2px;background:var(--jade);margin-right:9px}
+h1,h2{line-height:1.16;letter-spacing:-.036em;text-wrap:balance}
+h1{font-size:clamp(38px,4.6vw,55px);letter-spacing:-.05em;margin:10px 0 13px}
+em{font-family:Georgia,serif;font-weight:400;color:var(--jade);letter-spacing:-.045em}
+@media screen and (min-width:360px){h1 em{display:block}}
+h2{font-size:23px}
+.workspace{display:grid;grid-template-columns:minmax(298px,1fr) 2fr;gap:24px;align-items:start}
+aside,#guide,.preview{border:1px solid var(--line);border-radius:19px;background:white;padding:clamp(20px,2.5vw,30px);min-width:0}
+label,legend,button{font-size:15px;font-weight:640}
+aside>label,fieldset{display:block;margin-top:22px}
+fieldset{min-width:0;border:none}
+button,select{font-family:inherit;width:100%;min-height:46px;cursor:pointer;border:1px solid #93b4a8;border-radius:10px;background:white;color:var(--ink)}
+button:disabled,select:disabled{opacity:.6;cursor:default}
+select{font-size:16px;padding:0 10px;margin-top:7px}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:7px}
+.roles label{display:flex;justify-content:center;align-items:center;gap:6px;font-weight:560;font-size:14px;cursor:pointer;border-radius:10px;border:1px solid #93b4a8;min-height:44px}
+.roles label:has(input:checked){background:var(--mint);border-color:var(--jade);color:var(--jade)}
+input{accent-color:var(--jade);width:16px;height:16px;margin:0;cursor:pointer}
+.actions{display:grid;gap:9px;margin:26px 0 12px}
+button{color:var(--jade)}
+button:hover:not(:disabled),.roles label:hover{background:var(--mint);border-color:var(--jade)}
+#download{color:white;background:var(--jade);border-color:var(--jade)}
+#download:hover:not(:disabled){background:#095545}
+.fine,footer{font-size:13px;color:var(--muted)}
+.guide-top span{font-size:13px;white-space:nowrap;background:var(--mint);color:var(--jade);border-radius:20px;padding:4px 12px;font-weight:650}
+#opening,#wrap-up{font-size:14px;color:var(--body);margin-top:13px}
+ol{list-style:none;counter-reset:stage;margin:23px 0 3px}
+li{counter-increment:stage;position:relative;padding:2px 0 22px 49px}
+li::before{content:counter(stage);position:absolute;left:0;top:0;border-radius:50%;background:var(--mint);color:var(--jade);font-weight:700;text-align:center;width:33px;line-height:33px}
+li:not(:last-child)::after{content:"";position:absolute;left:16px;top:33px;bottom:0;width:1px;background:#bed9ca}
+.question{font-size:17px;font-weight:590;line-height:1.4;letter-spacing:-.01em;margin:5px 0}
+.check{color:var(--muted);font-size:14px}
+#wrap-up{border-top:1px solid var(--line);margin-top:0;padding-top:17px}
+.preview{background:var(--mint);margin:26px 0}
+.preview p{font-size:15px;color:var(--body);margin-top:9px;max-width:75ch}
+.preview a{flex:none;border-bottom:1px solid currentColor;font-size:16px;padding:6px 0}
+footer{align-items:flex-start;border-top:1px solid var(--line);padding:19px 0 38px}
+footer a{flex:none}
+footer p{max-width:78ch}
+:focus-visible{outline:3px solid #236f9b;outline-offset:3px}
+@media(max-width:810px){
+  .workspace{grid-template-columns:1fr;gap:17px}
+  .preview,footer{flex-direction:column;align-items:flex-start;gap:12px}
+  header .wrap{min-height:60px;gap:6px}
+  .brand{font-size:16px;gap:6px}
+  .brand img{width:27px;height:27px}
+  .intro{padding:26px 0 21px}
+  .intro p:last-child{font-size:16px}
+  .art{display:none}
+  .actions{grid-template-columns:1.6fr 1fr;margin:18px 0 10px}
+  aside>label,fieldset{margin-top:15px}
+  .question{font-size:16px}
+  li{padding-left:43px}
+}
+@media(max-width:480px){
+  .brand{font-size:14px}
+  header a{font-size:13px}
+  .eyebrow{font-size:11px;letter-spacing:1px}
+  aside,#guide,.preview{padding:17px}
+  h1{font-size:clamp(32px,9vw,39px)}
+  h2{font-size:20px}
+  .guide-top{gap:7px}
+  .guide-top span{padding:3px 8px;font-size:12px}
+  button{font-size:13px}
+  li{padding-left:36px}
+  li::before{width:26px;line-height:26px;font-size:14px}
+  li:not(:last-child)::after{left:13px;top:26px}
+}
+@page{margin:14mm}
+@media print{
+  :root{background:white;--ink:#111;--jade:#111;--muted:#333;--body:#222;--line:#aaa;font-size:11pt}
+  .wrap{width:100%}
+  header,aside,.art,.intro p:last-child,.preview,footer,.guide-top span,li:not(:last-child)::after{display:none}
+  .intro,.workspace{display:block;padding:0}
+  .eyebrow{font-size:9pt}
+  h1{font-size:21pt;margin:4pt 0 10pt}
+  #guide{padding:0;border:none}
+  h2{font-size:14pt}
+  #opening,#wrap-up,.check{font-size:10pt;line-height:1.35}
+  #opening{margin-top:5pt}
+  ol{margin:12pt 0}
+  li{break-inside:avoid;padding:0 0 0 28pt;counter-increment:stage;margin-bottom:12pt}
+  li::before{width:20pt;line-height:20pt;border:1px solid #888;background:white}
+  h3{font-size:9pt}
+  .question{font-size:11pt;margin:2pt 0;line-height:1.3}
+  .check::after{content:"";display:block;height:23pt;border-bottom:1px solid #999}
+  #wrap-up{padding:0;border:none}
+  #guide::after{content:"Wanxiang Persona · viewx.us/us/pickup/";display:block;font-size:9pt;margin-top:9pt}
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>英语口语陪练用户访谈招募筛选表 · 免费下载 | 万象 Persona</title>
+  <meta name="description" content="为口语陪练产品招募真人访谈对象。按实习面试、跨境电商、旅行或固定语伴场景，生成包含中性问题、筛选逻辑、反例配额和邀约话术的中文招募表。免登录，可下载 TXT。">
+  <meta name="theme-color" content="#116b59">
+  <link rel="canonical" href="https://viewx.us/cn/speaking/">
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="speaking.css">
+  <script defer src="speaking.js"></script>
+</head>
+<body>
+  <header><div class="wrap">
+    <a class="brand" href="/"><img src="/mark.svg" alt="" width="34" height="34">万象 Persona</a>
+    <a href="/cn/pricing/">产品定价访谈提纲 ↗</a>
+  </div></header>
+  <main class="wrap">
+    <section class="editor">
+      <p class="eyebrow">免费研究工具　/　招募准备</p>
+      <h1>英语口语陪练<span>用户访谈招募筛选表</span></h1>
+      <p>选一个要验证的使用场景，生成一份可直接交给招募同事的筛选表。既找练过的人，也听听没练的人怎么说。</p>
+      <noscript>请启用 JavaScript 以生成和下载招募表。</noscript>
+      <fieldset>
+        <legend>准备测试哪个场景？</legend>
+        <div class="scenes">
+          <label><input type="radio" name="scene" value="interview" checked><img src="/assets/person-3.webp" alt=""><span>实习面试<small>许念</small></span></label>
+          <label><input type="radio" name="scene" value="trade"><img src="/assets/person-4.webp" alt=""><span>跨境电商<small>周亦辰</small></span></label>
+          <label><input type="radio" name="scene" value="travel"><img src="/assets/person-7.webp" alt=""><span>旅行沟通<small>沈悦</small></span></label>
+          <label><input type="radio" name="scene" value="partner"><img src="/assets/person-6.webp" alt=""><span>固定语伴<small>刘博</small></span></label>
+        </div>
+      </fieldset>
+      <small class="hint">人物和场景是合成假设，仅供选题。</small>
+      <label class="size">计划访谈人数
+        <select id="size" aria-label="计划访谈人数"><option value="6">6 人</option><option value="9">9 人</option><option value="12">12 人</option></select>
+      </label>
+      <div class="actions">
+        <button id="download" type="button"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载筛选表 TXT</button>
+        <button id="copy" type="button">复制全文</button>
+      </div>
+      <small class="hint" id="status" role="status">本地生成，免登录，无需上传或填写个人信息。</small>
+      <a class="jump" href="#rehearsal">想先模拟访谈？查看四人试访草稿 ↓</a>
+      <textarea id="manual" rows="4" aria-label="复制筛选表全文" hidden readonly></textarea>
+    </section>
+    <article aria-labelledby="subject">
+      <div class="top"><strong>招募执行单</strong><span>真人访谈 · 内部使用</span></div>
+      <h2 id="subject" aria-live="polite"></h2>
+      <div id="sheet"></div>
+    </article>
+    <aside id="rehearsal">
+      <p class="eyebrow">招募前的模拟练习</p>
+      <h2>先听听四种视角</h2>
+      <p>打开一份每月 59 元的英语口语陪练试访草稿。固定覆盖以上四种场景，模拟回答仅用于提出假设，仍需真人验证。</p>
+      <a id="try" href="/?src=cn-speech#try/speaking">打开四人试访草稿　→</a>
+      <small>提交试访后才使用 1 轮。所选场景和人数仅用于本页筛选表的预览、复制和下载，不会带入试访。</small>
+    </aside>
+  </main>
+</body>
+</html>
