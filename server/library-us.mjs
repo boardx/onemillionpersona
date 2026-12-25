@@ -1,0 +1,96 @@
+// Synthetic research prompts. None of these scenarios report customer activity.
+export const usTopics = [
+  {
+    key: 'delivery', label: 'Delivery updates',
+    query: 'Who handles late delivery updates after a route changes?',
+    question: 'After a reroute, how would you check which arrival time the depot used and what could still go wrong?',
+    ids: ['US-0243', 'US-0299', 'US-0015'],
+  },
+  {
+    key: 'pickup', label: 'Store pickup',
+    query: 'Who helps shoppers when pickup items are missing from the shelf?',
+    question: 'When a pickup item is missing, how would you help the shopper and what might keep a faster search from helping?',
+    ids: ['US-0048', 'US-0159', 'US-0035'],
+  },
+  {
+    key: 'hiring', label: 'Interview scheduling',
+    query: 'Who reschedules interviews across time zones when a panel member cancels?',
+    question: 'How would you reschedule a panel interview across time zones and check whether the new invite worked for everyone?',
+    ids: ['US-0078', 'US-0140', 'US-0054'],
+  },
+]
+
+export const usCases = {
+  'US-0243': {
+    task: 'Hand off late delivery updates when a route changes near the end of a shift.',
+    signal: 'A driver revises the arrival time after the depot has already assigned a dock.',
+    alternative: 'Designate one dispatcher to post the final time and request confirmation from the depot.',
+    disconfirm: 'A confirmed handoff can still carry a bad estimate from the driver.',
+    answer: 'I would compare the time the depot used with the last driver update and check who acknowledged it. If the original estimate was wrong, assigning a single dispatcher would still leave the dock waiting.',
+    probe: 'When a route last changed near shift handoff, who confirmed the time the depot actually used?',
+  },
+  'US-0299': {
+    task: 'Test automated delivery alerts after a detour changes a route twice.',
+    signal: 'A late update reaches the receiving dock after a newer arrival estimate.',
+    alternative: 'Replay out-of-order alerts against a dispatcher calling the receiving team.',
+    disconfirm: 'Fewer outbound calls can hide a rise in duplicate messages and missed unloading slots.',
+    answer: 'I would replay two changes in reverse order and check the arrival time on the dock schedule. If an old alert can undo a newer one, I would keep the confirmation call even when automation is faster.',
+    probe: 'The last time two arrival alerts disagreed, how did you decide which one to act on?',
+  },
+  'US-0015': {
+    task: 'Copy a revised delivery time across dispatch sheets after a route change.',
+    signal: 'The routing sheet and the depot worksheet use different abbreviations for one stop.',
+    alternative: 'Match the stop code and compare both entries with the receiving team before sending an update.',
+    disconfirm: 'A shared sheet saves typing but cannot fix a time posted against the wrong stop.',
+    answer: 'I would trace the depot entry back to the route sheet using the stop code. If two stops share a nickname, copying the update automatically could send a perfectly good time to the wrong depot.',
+    probe: 'On your last reroute, how did you identify the same stop in each worksheet?',
+  },
+  'US-0048': {
+    task: 'Help shoppers find missing store pickup items across the shelf and stockroom.',
+    signal: 'Two staff members check the same shelf while nobody checks the pickup counter.',
+    alternative: 'Split the search by zone and mark each area checked before passing the request on.',
+    disconfirm: 'Dividing the work cannot recover inventory that was counted incorrectly at receiving.',
+    answer: 'I would ask the desk to check the holding area while I check the shelf and record what we find. If the delivery count was wrong, searching more efficiently would still leave the shopper without the item.',
+    probe: 'When a pickup item was missing, which locations did people check twice or skip?',
+  },
+  'US-0159': {
+    task: 'Observe how retail clients help shoppers choose substitutes for missing pickup items.',
+    signal: 'Staff send shelf photos to colleagues even though the customer asked for a catalog app.',
+    alternative: 'Try a paper substitute card alongside the catalog and follow the request through approval.',
+    disconfirm: 'A quicker match may leave the same wait if another person must approve a substitution.',
+    answer: 'I would watch a clerk offer a replacement and ask the shopper what would count as a match. If the wait is for approval, a better catalog might make the search faster without shortening pickup.',
+    probe: 'For the last unavailable item, how did the shopper accept or turn down the replacement?',
+  },
+  'US-0035': {
+    task: 'Check why an online pickup item is missing from the shelf in a shopper’s size.',
+    signal: 'The product page lists a style as available but the shelf label refers to a different size.',
+    alternative: 'Check the exact variant against the shelf label and the items set aside for pickup.',
+    disconfirm: 'Even a correct stock count may include an item already reserved for another shopper.',
+    answer: 'I would match the size on the shelf label to the requested variant and check the pickup hold area. If the last unit is already reserved, a new stock display alone would still point me to an unavailable item.',
+    probe: 'How did you verify the exact size the last time online availability differed from the shelf?',
+  },
+  'US-0078': {
+    task: 'Reassign interview slots across teams when a panel member cancels.',
+    signal: 'Two hiring teams need the same interviewer and only one replacement slot works across time zones.',
+    alternative: 'Hold replacement slots by team, then release unused capacity at a stated cutoff.',
+    disconfirm: 'A shorter average wait can conceal one team repeatedly losing a confirmed slot.',
+    answer: 'I would check the replacement slot against each panel member’s local hours and compare wait times by team. If one group keeps losing its slots, I would revisit the release rule even if the overall wait fell.',
+    probe: 'When two hiring teams needed one interviewer, what determined which panel kept the slot?',
+  },
+  'US-0140': {
+    task: 'Reschedule remote interviews across time zones after a panel cancellation.',
+    signal: 'A revised invitation shows two local start times that fall on different dates.',
+    alternative: 'Compare one local time with a dual-zone invitation using fictional interview dates.',
+    disconfirm: 'Fewer questions can mean people confidently picked the wrong day.',
+    answer: 'I would ask both sides to enter the date and time they plan to join, then compare the entries in one time zone. If two labels cause more wrong dates, I would go back to one local time.',
+    probe: 'Which date and time did you put on your calendar after the last cross-time-zone change?',
+  },
+  'US-0054': {
+    task: 'Notify each attendee when a hiring panel member cancels and the interview moves.',
+    signal: 'Someone accepts a revised invitation but still has the original meeting on their calendar.',
+    alternative: 'Check the cancellation and replacement separately for each attendee in their local time.',
+    disconfirm: 'A delivery receipt for the new invitation does not show whether the old event disappeared.',
+    answer: 'I would ask each attendee which meeting is still on their calendar and check the local start time. If both events remain visible, a delivered invitation would not tell me whether everyone will join the same call.',
+    probe: 'After your last interview moved, what happened to the original calendar entry?',
+  },
+}

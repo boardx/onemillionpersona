@@ -1,0 +1,96 @@
+// Fictional consumer-side tasks. No transaction or hiring history is implied.
+export const usCustomerTopics = [
+  {
+    key: 'receiver', label: 'Package recipients',
+    query: 'Who got a delay alert for a package they were expecting at home?',
+    question: 'If your package was delayed, how would you decide whether to wait at home or change your plans?',
+    ids: ['US-0069', 'US-0075', 'US-0082'],
+  },
+  {
+    key: 'shopper', label: 'Pickup shoppers',
+    query: 'Which shoppers got a ready-for-pickup text but left the store without their order?',
+    question: 'If the store could not find your order after a pickup alert, what would you need before making another trip?',
+    ids: ['US-0034', 'US-0040', 'US-0062'],
+  },
+  {
+    key: 'applicant', label: 'Job applicants',
+    query: 'Who had to move their job interview because the recruiter was in another time zone?',
+    question: 'If a recruiter in another time zone moved your interview, how would you confirm the new time on your end?',
+    ids: ['US-0019', 'US-0146', 'US-0277'],
+  },
+]
+
+export const usCustomerCases = {
+  'US-0069': {
+    task: 'Decide when to resume a home repair after a package with a replacement part is delayed.',
+    signal: 'A delay alert changes the delivery date but leaves the arrival window open.',
+    alternative: 'Keep the repair on hold and check the next carrier scan before clearing the workbench.',
+    disconfirm: 'More alerts offer little help if none gives a reliable day to restart the repair.',
+    answer: 'I would check the latest tracking scan before taking anything apart at home. If the replacement part still has no delivery date, another delay notice would not help me plan the repair.',
+    probe: 'When a package last ran late, what did the tracking page tell you that changed your plans?',
+  },
+  'US-0075': {
+    task: 'Fit a delayed home delivery around a client sketch review.',
+    signal: 'The new package arrival window overlaps a time reserved for presenting artwork.',
+    alternative: 'Ask whether the package can be held for pickup after the review.',
+    disconfirm: 'A pickup option outside the delivery window may still conflict with the last client call.',
+    answer: 'I would compare the revised delivery window with my sketch review and look for a pickup option. If the pickup desk closes before my last call ends, I would still need another day.',
+    probe: 'How did you decide what to do when a revised delivery time conflicted with a client call?',
+  },
+  'US-0082': {
+    task: 'Respond to a late package notice for a home delivery before leaving for a kitchen shift.',
+    signal: 'The updated delivery window starts after the recipient leaves for work.',
+    alternative: 'Check whether the carrier can move the delivery to a day off.',
+    disconfirm: 'An accurate alert may arrive too late to change the delivery before a shift.',
+    answer: 'I would check for a new delivery day before leaving for prep. If the message only reaches me after the kitchen gets busy, I could miss the chance to reschedule even if the new time is accurate.',
+    probe: 'What could you still change when you saw the last delivery delay message?',
+  },
+  'US-0034': {
+    task: 'Avoid a second drive into town if a store cannot locate an order marked ready for pickup.',
+    signal: 'The ready text covers a weekly shopping trip but the counter cannot find the full order.',
+    alternative: 'Confirm which items are physically set aside before driving back.',
+    disconfirm: 'A second automatic notice may repeat the same inventory error.',
+    answer: 'I would ask the store to confirm each item before I drive back into town. If another ready text just repeats the same stock record, I would wait until my next weekly trip.',
+    probe: 'After an unsuccessful pickup, what information did you use to decide whether to return?',
+  },
+  'US-0040': {
+    task: 'Decide whether to wait at pickup for a missing order between work shifts.',
+    signal: 'A shopper has a ready-for-pickup message but little time before the next shift.',
+    alternative: 'Request a later collection window that fits the shift schedule.',
+    disconfirm: 'A longer holding period may still end before the next day off.',
+    answer: 'I would ask how long the store could hold my order and check my shift schedule. If the hold expires before I can come back, a longer wait at the counter might still leave me empty-handed.',
+    probe: 'When the store could not find your order, how did your next shift affect what you did?',
+  },
+  'US-0062': {
+    task: 'Check whether a missing repair item at store pickup can be replaced without another drive.',
+    signal: 'A ready alert names the product family but the exact part is unavailable at the counter.',
+    alternative: 'Compare the offered substitute with the measurements of the part at home.',
+    disconfirm: 'A substitute can look identical and still have the wrong mounting dimensions.',
+    answer: 'I would compare the replacement with my repair notes before accepting it at pickup. If the holes do not line up, I would leave without the item even if the store calls it a match.',
+    probe: 'The last time a pickup item was missing, how did you decide whether a substitute would fit?',
+  },
+  'US-0019': {
+    task: 'Ask a recruiter in another time zone to move a job interview that overlaps a training lab.',
+    signal: 'An interview slot looks free until the applicant converts it to local class time.',
+    alternative: 'Send two available times with the local date and time zone shown for each.',
+    disconfirm: 'A reply that confirms only the hour leaves the time zone unresolved.',
+    answer: 'I would check the interview against my lab schedule and offer two local times. If the recruiter replies with just an hour, I would ask which time zone they mean before rearranging class.',
+    probe: 'How did you check the recruiter’s proposed time against your training schedule?',
+  },
+  'US-0146': {
+    task: 'Confirm the local start of a rescheduled job interview after moving to a new city.',
+    signal: 'A calendar still uses the previous city while the recruiter lists another time zone.',
+    alternative: 'Check the time zone on the calendar and compare the updated invitation with the recruiter’s message.',
+    disconfirm: 'Automatic conversion can mislead an applicant whose calendar still uses an old location.',
+    answer: 'I would check the time zone on my calendar before preparing my portfolio for the new slot. If my device still uses my old city, accepting the invite alone would not tell me when to join.',
+    probe: 'Which clock or calendar did you check before joining your last rescheduled interview?',
+  },
+  'US-0277': {
+    task: 'Move an interview with an East Coast recruiter around a group presentation in San Diego.',
+    signal: 'The recruiter is three hours ahead and the new interview overlaps a class project.',
+    alternative: 'Confirm the revised Pacific time before asking classmates to change the presentation plan.',
+    disconfirm: 'A correct time conversion still leaves a conflict if the class presentation cannot move.',
+    answer: 'I would convert the new interview time to Pacific time and check our group presentation first. If my classmates cannot move it, I would ask the recruiter for a different slot even after confirming the time zone.',
+    probe: 'What did you do after you put a recruiter’s proposed time into your own time zone?',
+  },
+}
